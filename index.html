@@ -421,15 +421,15 @@ body.pinned .sticky{right:calc(var(--pw) + 12px)}
 </div>
 
 <div class="view" id="v-tarifs">
-  <div class="pagehead"><div class="photo"><img alt="" src="https://i0.wp.com/azurmareresidence.com/wp-content/uploads/2022/05/panoramic-g5d8cb2cbf_1920.jpg?w=1800&ssl=1" onerror="this.remove()"></div><div class="wrap"><span class="eyebrow">Tarifs</span><h1>Tarifs et conditions</h1><p>À partir de 620 €* la semaine, d'avril à octobre. Prix 2026 hors taxe de séjour.</p></div></div>
+  <div class="pagehead"><div class="photo"><img alt="" src="https://i0.wp.com/azurmareresidence.com/wp-content/uploads/2022/05/panoramic-g5d8cb2cbf_1920.jpg?w=1800&ssl=1" onerror="this.remove()"></div><div class="wrap"><span class="eyebrow">Tarifs</span><h1>Tarifs et conditions</h1><p>À partir de 620 €* la semaine, du printemps à l'automne. Hors taxe de séjour.</p></div></div>
   <section><div class="wrap">
     <div class="tw"><table><thead><tr><th>Période</th><th>T1 semaine</th><th>T1 4 nuits</th><th>T2 semaine</th><th>T2 4 nuits</th><th>T3 semaine</th><th>T3 4 nuits</th></tr></thead><tbody>
-      <tr><td>25 avr. – 13 juin</td><td>620 €</td><td>110 €/nuit</td><td>660 €</td><td>130 €/nuit</td><td>990 €</td><td>160 €/nuit</td></tr>
-      <tr class="peak"><td>13 juin – 4 juil.</td><td>690 €</td><td>–</td><td>770 €</td><td>–</td><td>1 110 €</td><td>–</td></tr>
-      <tr class="peak"><td>4 juil. – 22 août</td><td>780 €</td><td>–</td><td>830 €</td><td>–</td><td>1 290 €</td><td>–</td></tr>
-      <tr><td>22 août – 5 sept.</td><td>690 €</td><td>110 €/nuit</td><td>770 €</td><td>130 €/nuit</td><td>1 110 €</td><td>160 €/nuit</td></tr>
-      <tr><td>5 sept. – 24 oct.</td><td>620 €</td><td>110 €/nuit</td><td>660 €</td><td>130 €/nuit</td><td>990 €</td><td>160 €/nuit</td></tr></tbody></table></div>
-    <p class="fn" style="margin-top:10px">* Tarifs 2026 en cours d'actualisation : ils seront mis à jour prochainement.</p>
+      <tr><td>Printemps</td><td>620 €</td><td>110 €/nuit</td><td>660 €</td><td>130 €/nuit</td><td>990 €</td><td>160 €/nuit</td></tr>
+      <tr class="peak"><td>Début d'été</td><td>690 €</td><td>–</td><td>770 €</td><td>–</td><td>1 110 €</td><td>–</td></tr>
+      <tr class="peak"><td>Haute saison</td><td>780 €</td><td>–</td><td>830 €</td><td>–</td><td>1 290 €</td><td>–</td></tr>
+      <tr><td>Fin d'été</td><td>690 €</td><td>110 €/nuit</td><td>770 €</td><td>130 €/nuit</td><td>1 110 €</td><td>160 €/nuit</td></tr>
+      <tr><td>Automne</td><td>620 €</td><td>110 €/nuit</td><td>660 €</td><td>130 €/nuit</td><td>990 €</td><td>160 €/nuit</td></tr></tbody></table></div>
+    <p class="fn" style="margin-top:10px">* Tarifs indicatifs : ils évoluent chaque année, surtout en haute saison. Contactez-nous pour le tarif exact de votre séjour.</p>
     <div class="cond">
       <div><b>Horaires</b><p>Arrivée à partir de 15 h, départ jusqu'à 10 h. Samedi au samedi en haute et très haute saison. Minimum 4 nuits le reste de l'année.</p></div>
       <div><b>Frais</b><p>Frais de dossier 20 €. Taxe de séjour en plus, calculée au réel selon le nombre de personnes et leur âge.</p></div>
@@ -687,9 +687,9 @@ $('#ty').onchange=()=>{const m={T1:3,T2:4,T3:5}[$('#ty').value];if(+$('#px').val
 $('#eng').onsubmit=e=>{e.preventDefault();const a=new Date($('#d1').value),b=new Date($('#d2').value),q=$('#qt'),n=Math.round((b-a)/864e5),k=$('#ty').value,r=T[k];let tot=0,peak=false,closed=false;
  if(!(n>0)){q.className='quote on';q.innerHTML='<div>Choisissez une date de départ après l\'arrivée.</div>';return}
  for(let i=0;i<n;i++){const d=new Date(a);d.setDate(d.getDate()+i);const p=per(d);if(p<0){closed=true;continue}if(p===1||p===2)peak=true;tot+=(n<7&&(p===0||p===3||p===4))?r.d:r.w[p]/7}
- let msg='';if(closed)msg='La résidence est ouverte du 25 avril au 24 octobre. ';else{if(n<4)msg+='Minimum 4 nuits. ';if(peak&&(n%7!==0||a.getDay()!==6))msg+='Du 13 juin au 22 août, les locations se font du samedi au samedi. '}
+ let msg='';if(closed)msg='La résidence est ouverte du printemps à l'automne : contactez-nous pour ces dates. ';else{if(n<4)msg+='Minimum 4 nuits. ';if(peak&&(n%7!==0||a.getDay()!==6))msg+='En haute saison, les locations se font du samedi au samedi. '}
  tot=Math.round(tot)+20;q.className='quote on';
- q.innerHTML=!msg?`<div><div class="tot">${eur(tot)}</div><small>${n} nuit${n>1?'s':''} en ${k}, frais de dossier de 20 € inclus. Taxe de séjour en plus. Estimation sur les tarifs 2026, à confirmer pour 2027.</small></div><a class="btn btn-deep" href="#contact" id="go">Demander ce séjour</a>`:`<div><small style="color:#b4561b;font-weight:700">${msg}</small></div><a class="btn btn-line" href="#contact">Nous contacter</a>`;
+ q.innerHTML=!msg?`<div><div class="tot">${eur(tot)}</div><small>${n} nuit${n>1?'s':''} en ${k}, frais de dossier de 20 € inclus. Taxe de séjour en plus. Estimation indicative, tarif confirmé à la réservation.</small></div><a class="btn btn-deep" href="#contact" id="go">Demander ce séjour</a>`:`<div><small style="color:#b4561b;font-weight:700">${msg}</small></div><a class="btn btn-line" href="#contact">Nous contacter</a>`;
  const go=$('#go');if(go)go.onclick=()=>{$('#cm').value=`Bonjour, je souhaite réserver un ${k} du ${a.toLocaleDateString('fr-FR')} au ${b.toLocaleDateString('fr-FR')} pour ${$('#px').value} personne(s). Estimation : ${eur(tot)}.`}};
 $('#cf').onsubmit=e=>{e.preventDefault();const s=encodeURIComponent('Demande de séjour - '+$('#cn').value),b=encodeURIComponent($('#cm').value+'\n\n'+$('#cn').value+'\n'+$('#cp').value+'\n'+$('#ce').value);$('#cs').textContent='Votre messagerie va s\'ouvrir. Sinon, écrivez à azurmare@groupepbi.immo.';location.href=`mailto:azurmare@groupepbi.immo?subject=${s}&body=${b}`};
 const IDX=[['accueil','Accueil','plage chemin privé parking pétanque jardin clés en main sécurité confiance expertise'],['appartements','Appartements','T1 T2 T3 façade climatisation wifi cuisine lit capacité'],['activites','Activités','Bormes-les-Mimosas Îles d\'Or Porquerolles Port-Cros Brégançon Rayol Anglade restaurants vin'],['localisation','Localisation','Saint-Clair Maures plage histoire hameaux plan carte accès'],['tarifs','Tarifs','prix semaine 4 nuits taxe de séjour arrhes dépôt de garantie animaux réserver'],['contact','Contact','téléphone e-mail formulaire adresse horaires facebook'],['residents','Espace résidents','règlement inventaire état descriptif plan d\'accès numéros utiles urgence bureau mode d\'emploi lessive four idées vacances temps forts']];
