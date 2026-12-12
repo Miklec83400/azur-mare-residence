@@ -42,16 +42,16 @@ h1{font-size:clamp(2.5rem,6.5vw,4.8rem)}h2{font-size:clamp(1.7rem,3.2vw,2.5rem)}
 .btn-line{border:1.5px solid currentColor;background:transparent;color:var(--ink)}
 .ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
 header{position:fixed;inset:0 0 auto 0;z-index:50;background:var(--hdr);backdrop-filter:blur(12px);box-shadow:0 2px 18px rgba(14,58,82,.1)}
-.bar{display:flex;align-items:center;justify-content:space-between;height:80px;gap:14px}
+.bar{display:flex;align-items:center;justify-content:space-between;height:77px;gap:14px}
 .logo{display:flex;align-items:center;color:var(--logo)!important;text-decoration:none}
-.lg{height:64px;width:auto;display:block;color:var(--logo)}
+.lg{height:73px;width:auto;display:block;color:var(--logo)}
 nav.main{display:flex;gap:2px}
 nav.main a{white-space:nowrap;padding:.5rem .8rem;border-radius:999px;text-decoration:none;font-weight:600;font-size:.88rem;color:var(--ink)}
 nav.main a:hover,nav.main a.on{background:var(--gold);color:var(--on-gold)}
 .tools{display:flex;gap:8px;align-items:center}
 .ico{width:42px;height:42px;border-radius:50%;border:0;background:var(--soft);color:var(--ink);cursor:pointer;display:grid;place-items:center}
 .burger{display:none}
-@media(max-width:1020px){nav.main,.tools .btn{display:none}.burger{display:grid}.bar{height:72px}.lg{height:54px}}
+@media(max-width:1020px){nav.main,.tools .btn{display:none}.burger{display:grid}.bar{height:69px}.lg{height:65px}}
 .veil{position:fixed;inset:0;background:rgba(8,24,34,.5);z-index:60;opacity:0;pointer-events:none;transition:opacity .25s}
 .veil.open{opacity:1;pointer-events:auto}
 .panel{position:fixed;inset:0 0 0 auto;width:min(420px,92vw);background:var(--card);color:var(--ink);z-index:70;transform:translateX(105%);transition:transform .3s cubic-bezier(.2,.8,.2,1);padding:22px;display:flex;flex-direction:column;gap:16px;overflow:auto;box-shadow:-20px 0 60px rgba(0,0,0,.3)}
@@ -245,6 +245,30 @@ footer a{display:block;text-decoration:none;padding:3px 0;opacity:.85}footer a:h
 .gm img{border-radius:calc(var(--r) - 5px)}
 .gt button{border-radius:10px}
 .lb img{border:3px solid rgba(255,255,255,.85)}
+
+header{transition:right .3s}
+body{transition:padding-right .3s}
+:root{--pw:0px}
+body.pinned{padding-right:var(--pw)}
+body.pinned header{right:var(--pw)}
+body.pinned .sticky{right:calc(var(--pw) + 12px)}
+.panel.big.pinned{width:540px;box-shadow:none;border-left:1px solid var(--line)}
+.pg{display:flex;gap:8px}
+.pin[aria-pressed=true]{background:var(--gold);color:var(--on-gold)}
+@media(max-width:1099px){.pin{display:none}}
+.lb .lbx{top:16px;right:16px}
+.lb .lbn{top:50%;translate:0 -50%;background:rgba(255,255,255,.92);color:#17303f;width:48px;height:48px;z-index:3}
+.lb .lbn.prev{left:16px;right:auto}.lb .lbn.next{right:16px;left:auto}
+.lb .lbn:hover{background:#fff;transform:scale(1.06)}
+.lbc{position:absolute;bottom:16px;left:50%;translate:-50% 0;background:rgba(255,255,255,.92);color:#17303f;font-weight:700;font-size:.8rem;padding:.3rem .8rem;border-radius:999px}
+.lbc:empty{display:none}
+@media(max-width:600px){.lb .lbn{width:40px;height:40px}.lb .lbn.prev{left:8px}.lb .lbn.next{right:8px}}
+.mapo{position:absolute;left:12px;bottom:12px;z-index:2;background:rgba(255,255,255,.92);color:#17303f;font:600 .76rem var(--body);padding:.38rem .8rem;border-radius:999px;text-decoration:none;box-shadow:0 3px 12px rgba(0,0,0,.2)}
+.mapo:hover{background:#fff}
+.feat{display:grid;gap:10px}
+.fe{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;align-items:center;background:#b4561b;color:#fff;border-radius:16px;padding:14px 18px;text-decoration:none}
+.fe b{font-family:var(--display);font-size:2.3rem;line-height:1}.fe strong{display:block;font-size:1.02rem}.fe small{display:block;font-size:.82rem;line-height:1.45;opacity:.95;margin-top:2px}
+.fe.deaf{background:var(--deep);color:#fff;border:1px solid rgba(255,255,255,.18)}
 </style>
 </head>
 <body>
@@ -270,6 +294,9 @@ footer a{display:block;text-decoration:none;padding:3px 0;opacity:.85}footer a:h
 <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
 <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></symbol>
 <symbol id="i-go" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></symbol>
+<symbol id="i-prev" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+<symbol id="i-next" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+<symbol id="i-pushpin" viewBox="0 0 24 24"><path d="M9 3h6l-1 6 3 3v2H7v-2l3-3zM12 14v7"/></symbol>
 <symbol id="i-fb" viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></symbol>
 </svg>
 
@@ -435,8 +462,8 @@ footer a{display:block;text-decoration:none;padding:3px 0;opacity:.85}footer a:h
 </div><div class="fb"><span>© 2026 Azur - Mare Résidence</span><span>Photos des fiches activités : Wikimedia Commons (CC BY / CC BY-SA), office de tourisme du Lavandou</span></div></div></footer>
 
 <div class="sticky"><a class="btn btn-deep" href="tel:+33494461502">Appeler</a><a class="btn btn-gold" href="#tarifs">Réserver</a></div>
-<div class="lb" id="lb"><button class="ico" aria-label="Fermer"><svg class="ic"><use href="#i-x"/></svg></button><img alt=""></div>
-<div class="modal" id="mapm"><div class="mbox"><button class="ico" id="mapx" aria-label="Fermer la carte"><svg class="ic"><use href="#i-x"/></svg></button><iframe title="Plan d'accès" id="mapf"></iframe></div></div>
+<div class="lb" id="lb"><button class="ico lbx" aria-label="Fermer"><svg class="ic"><use href="#i-x"/></svg></button><button class="ico lbn prev" aria-label="Photo précédente"><svg class="ic"><use href="#i-prev"/></svg></button><img alt=""><button class="ico lbn next" aria-label="Photo suivante"><svg class="ic"><use href="#i-next"/></svg></button><span class="lbc"></span></div>
+<div class="modal" id="mapm"><div class="mbox"><button class="ico" id="mapx" aria-label="Fermer la carte"><svg class="ic"><use href="#i-x"/></svg></button><iframe title="Plan d'accès" id="mapf"></iframe><a class="mapo" id="mapo" target="_blank" rel="noopener">Ouvrir dans un nouvel onglet ↗</a></div></div>
 
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
@@ -454,15 +481,32 @@ function show(){let h=(location.hash||'#accueil').slice(1);if(!P.some(p=>p[0]===
  $$('.view').forEach(v=>v.classList.toggle('on',v.id==='v-'+h));$$('[data-p]').forEach(a=>a.classList.toggle('on',a.dataset.p===h));
  scrollTo(0,0);closeAll();document.title=(h==='accueil'?'':P.find(p=>p[0]===h)[1]+' · ')+'Azur - Mare Résidence'}
 addEventListener('hashchange',show);
-function closeAll(){$$('.panel').forEach(p=>p.classList.remove('open'));$('#veil').classList.remove('open');document.body.classList.remove('lock');$('#mapm').classList.remove('on');$('#lb').classList.remove('on')}
-function openP(id){closeAll();$(id).classList.add('open');$('#veil').classList.add('open');if(id==='#pa')document.body.classList.add('lock')}
+let PIN=false;const PW=540;
+const TH=[];(function(){const out=[];for(const sh of document.styleSheets){let rules;try{rules=sh.cssRules}catch(e){continue}for(const r of rules){if(r.type!==CSSRule.MEDIA_RULE)continue;const m=r.conditionText.match(/^\(max-width:\s*(\d+)px\)$/);if(!m)continue;const n=+m[1];if(!TH.includes(n))TH.push(n);for(const ir of r.cssRules){if(ir.type!==CSSRule.STYLE_RULE)continue;out.push(ir.selectorText.split(',').map(x=>'html[data-w~="'+n+'"] '+x.trim()).join(',')+'{'+ir.style.cssText+'}')}}}const st=document.createElement('style');st.textContent=out.join('\n');document.head.appendChild(st)})();
+function setW(){const h=document.documentElement;if(!PIN){h.removeAttribute('data-w');return}const w=h.clientWidth-PW;h.setAttribute('data-w',TH.filter(t=>w<=t).join(' '))}
+function syncPin(){$$('.pin').forEach(b=>b.setAttribute('aria-pressed',PIN))}
+function pinIt(){if(innerWidth<1100)return;PIN=true;document.documentElement.style.setProperty('--pw',PW+'px');document.body.classList.add('pinned');document.body.classList.remove('lock');$('#pa').classList.add('pinned');$('#veil').classList.remove('open');setW();syncPin()}
+function unpin(){if(!PIN)return;PIN=false;document.documentElement.style.setProperty('--pw','0px');document.body.classList.remove('pinned');$('#pa').classList.remove('pinned');setW();syncPin();if($('#pa').classList.contains('open')){$('#veil').classList.add('open');document.body.classList.add('lock')}}
+addEventListener('resize',()=>{if(PIN&&innerWidth<1100)unpin();else setW()});
+const PH=t=>`<div class="phead"><b>${t}</b><span class="pg"><button class="ico pin" data-pin aria-label="Épingler le panneau" aria-pressed="${PIN}"><svg class="ic"><use href="#i-pushpin"/></svg></button><button class="ico" data-close aria-label="Fermer"><svg class="ic"><use href="#i-x"/></svg></button></span></div>`;
+const ITN=q=>` data-itin="${q.replace(/"/g,'&quot;')}"`;
+function openMap(q,z=15){$('#mapf').src='https://maps.google.com/maps?q='+encodeURIComponent(q)+'&t=m&z='+z+'&output=embed&iwloc=near';$('#mapo').href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);$('#mapm').classList.add('on')}
+function closeAll(force){$$('.panel').forEach(p=>{if(PIN&&p.id==='pa'&&!force)return;p.classList.remove('open')});$('#veil').classList.remove('open');if(!PIN||force)document.body.classList.remove('lock');$('#mapm').classList.remove('on');$('#lb').classList.remove('on')}
+function _unused(){$$('.panel').forEach(p=>p.classList.remove('open'));$('#veil').classList.remove('open');document.body.classList.remove('lock');$('#mapm').classList.remove('on');$('#lb').classList.remove('on')}
+function openP(id){if(id==='#pa'&&PIN){$('#pa').classList.add('open');return}closeAll();$(id).classList.add('open');$('#veil').classList.add('open');if(id==='#pa')document.body.classList.add('lock')}
 $('#bb').onclick=()=>openP('#pm');$('#bs').onclick=()=>{openP('#ps');setTimeout(()=>$('#q').focus(),300)};
-$('#veil').onclick=closeAll;
+$('#veil').onclick=()=>closeAll();
 document.addEventListener('click',e=>{
- if(e.target.closest('[data-close]'))closeAll();
- if(e.target.closest('[data-map]')){$('#mapf').src='https://maps.google.com/maps?q=Chemin%20des%20naiades%2C%20le%20lavandou&t=m&z=16&output=embed&iwloc=near';$('#mapm').classList.add('on')}
+ const nv=e.target.closest('.lbn');if(nv){lbGo(nv.classList.contains('next')?1:-1);return}
+ const cl=e.target.closest('[data-close]');if(cl){if(cl.closest('#pa'))unpin();closeAll(true)}
+ if(e.target.closest('[data-pin]')){PIN?unpin():pinIt()}
+ if(e.target.closest('[data-map]'))openMap('Chemin des naiades, le lavandou',16);
+ const it=e.target.closest('[data-itin]');if(it&&matchMedia('(min-width:1000px) and (hover:hover)').matches){e.preventDefault();openMap(it.dataset.itin)}
  const th=e.target.closest('.gt button');if(th){const g=th.closest('.gl'),im=th.querySelector('img');g.querySelector('.gm img').src=im.dataset.big;g.querySelectorAll('.gt button').forEach(b=>b.classList.toggle('on',b===th))}
- const zo=e.target.closest('.gm,.tile.zm,.media.zm');if(zo){const im=zo.querySelector('img');if(im)openLB(im.currentSrc||im.src,zo)}
+ const zo=e.target.closest('.gm,.tile.zm,.media.zm');if(zo){const im=zo.querySelector('img');if(im){const abs=x=>new URL(x,location.href).href;let list;
+  if(zo.classList.contains('gm'))list=[...zo.closest('.gl').querySelectorAll('.gt img')].map(i=>i.dataset.big);
+  else if(zo.classList.contains('tile'))list=[...zo.closest('.strip').querySelectorAll('.tile.zm img')].map(i=>i.currentSrc||i.src);
+  list=(list&&list.length?list:[im.currentSrc||im.src]).map(abs);const cur=abs(im.currentSrc||im.src);openLB(list,Math.max(0,list.indexOf(cur)),zo)}}
  if(e.target.closest('#lb'))closeLB();
  const rs=e.target.closest('[data-res]');if(rs)openRes(rs.dataset.res);
  const pv=e.target.closest('[data-pv]');if(pv){const box=pv.closest('.dl').querySelector('.pv');box.innerHTML=box.firstChild?'':`<iframe title="Aperçu du document" loading="lazy" src="https://docs.google.com/viewer?embedded=true&url=${encodeURIComponent(pv.dataset.pv)}"></iframe>`;pv.textContent=box.firstChild?'Masquer':'Aperçu'}
@@ -470,15 +514,24 @@ document.addEventListener('click',e=>{
  const ct=e.target.closest('[data-act]');if(ct)openAct(ct.dataset.act);
  const fl=e.target.closest('[data-f]');if(fl){$$('[data-f]').forEach(b=>b.classList.toggle('on',b===fl));$$('.r').forEach(r=>r.style.display=(fl.dataset.f==='all'||r.dataset.t===fl.dataset.f)?'':'none')}
 });
-addEventListener('keydown',e=>{if(e.key==='Escape'){closeLB();closeAll()}});
-function openLB(src,from){const lb=$('#lb'),im=lb.querySelector('img');src=src.replace(/w=\d+/,'w=1600');im.style.opacity=0;im.src=src;
- im.onload=()=>{lb.classList.add('on');lb.animate([{opacity:0},{opacity:1}],{duration:320,fill:'both'});const r=im.getBoundingClientRect();im.style.opacity=1;
+addEventListener('keydown',e=>{if($('#lb').classList.contains('on')){if(e.key==='ArrowRight')lbGo(1);if(e.key==='ArrowLeft')lbGo(-1)}if(e.key==='Escape'){closeLB();closeAll()}});
+let tx=null;$('#lb').addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});$('#lb').addEventListener('touchend',e=>{if(tx===null)return;const d=e.changedTouches[0].clientX-tx;tx=null;if(Math.abs(d)>50)lbGo(d<0?1:-1)},{passive:true});
+let LBL=[],LBI=0;const upg=x=>x.replace(/w=\d+/,'w=1600');
+function lbMeta(){const n=LBL.length;$('#lb .lbc').textContent=n>1?(LBI+1)+' / '+n:'';$$('#lb .lbn').forEach(b=>b.style.display=n>1?'':'none')}
+function openLB(list,idx,from){const lb=$('#lb'),im=lb.querySelector('img');LBL=list;LBI=idx;lbMeta();im.style.opacity=0;im.src=upg(LBL[LBI]);
+ im.onload=()=>{lb.classList.add('on');lb.animate([{opacity:0},{opacity:1}],{duration:700,fill:'both'});const r=im.getBoundingClientRect();im.style.opacity=1;
   if(from&&r.width){const f=from.getBoundingClientRect(),dx=f.left+f.width/2-(r.left+r.width/2),dy=f.top+f.height/2-(r.top+r.height/2),sc=Math.max(.15,Math.min(f.width/r.width,1));
-   const crumpled='polygon(22% 18%,52% 26%,80% 20%,74% 52%,84% 82%,50% 70%,18% 84%,26% 52%)',flat='polygon(0 0,50% 0,100% 0,100% 50%,100% 100%,50% 100%,0 100%,0 50%)';
-   im.animate([{transform:`translate(${dx}px,${dy}px) scale(${sc}) perspective(900px) rotateX(55deg) rotateY(-30deg) rotate(-10deg)`,clipPath:crumpled,opacity:.3,filter:'blur(5px) brightness(1.4)'},
-    {transform:`translate(${dx*.25}px,${dy*.25}px) scale(${.55+sc*.3}) perspective(900px) rotateX(18deg) rotateY(-8deg) rotate(3deg)`,clipPath:'polygon(8% 6%,50% 10%,94% 4%,96% 50%,92% 94%,50% 96%,6% 92%,4% 50%)',opacity:.9,filter:'blur(1px) brightness(1.1)',offset:.55},
-    {transform:'none',clipPath:flat,opacity:1,filter:'blur(0) brightness(1)'}],{duration:900,easing:'cubic-bezier(.22,1.25,.36,1)'})}
-  else im.animate([{transform:'scale(.92)',opacity:0},{transform:'none',opacity:1}],{duration:380,easing:'ease-out'})}}
+   const T=(k,s2,rx,ry,rz)=>`translate(${dx*k}px,${dy*k}px) scale(${s2}) perspective(900px) rotateX(${rx}deg) rotateY(${ry}deg) rotate(${rz}deg)`;
+   im.animate([
+    {transform:T(1,sc,58,-34,-12),clipPath:'polygon(22% 18%,52% 26%,80% 20%,74% 52%,84% 82%,50% 70%,18% 84%,26% 52%)',opacity:.25,filter:'blur(5px) brightness(1.45)',offset:0},
+    {transform:T(.55,.3+sc*.3,46,-22,-7),clipPath:'polygon(12% 10%,52% 16%,90% 8%,88% 50%,92% 92%,50% 86%,10% 94%,12% 50%)',opacity:.7,filter:'blur(2px) brightness(1.25)',offset:.3},
+    {transform:T(.18,.75,16,-8,3),clipPath:'polygon(4% 3%,50% 6%,97% 2%,98% 50%,96% 97%,50% 95%,3% 98%,2% 50%)',opacity:.95,filter:'blur(.5px) brightness(1.08)',offset:.65},
+    {transform:T(0,1.03,0,0,0),clipPath:'polygon(0 0,50% 0,100% 0,100% 50%,100% 100%,50% 100%,0 100%,0 50%)',opacity:1,filter:'blur(0) brightness(1)',offset:.86},
+    {transform:T(0,1,0,0,0),clipPath:'polygon(0 0,50% 0,100% 0,100% 50%,100% 100%,50% 100%,0 100%,0 50%)',opacity:1,filter:'blur(0) brightness(1)',offset:1}],
+    {duration:1800,easing:'cubic-bezier(.3,.7,.3,1)'})}
+  else im.animate([{transform:'scale(.92)',opacity:0},{transform:'none',opacity:1}],{duration:500,easing:'ease-out'})}}
+function lbGo(d){if(LBL.length<2)return;const im=$('#lb img');LBI=(LBI+d+LBL.length)%LBL.length;lbMeta();
+ im.animate([{opacity:1,transform:'none'},{opacity:0,transform:`translateX(${-d*50}px)`}],{duration:180,fill:'forwards'}).onfinish=()=>{im.style.opacity=0;im.getAnimations().forEach(a=>a.cancel());im.onload=()=>{im.style.opacity=1;im.animate([{opacity:0,transform:`translateX(${d*50}px)`},{opacity:1,transform:'none'}],{duration:320,easing:'ease-out'})};im.src=upg(LBL[LBI])}}
 function closeLB(){const lb=$('#lb');if(!lb.classList.contains('on'))return;const a=lb.animate([{opacity:1},{opacity:0}],{duration:220});a.onfinish=()=>lb.classList.remove('on')}
 function gal(list,cls=''){return `<div class="gl ${cls}"><div class="gm photo"><img alt="${list[0].a}" src="${list[0].u}" onerror="this.remove()"></div>`+(list.length>1?`<div class="gt">${list.map((p,i)=>`<button class="${i?'':'on'}" aria-label="${p.a}"><img alt="" loading="lazy" src="${p.u}" data-big="${p.u}" onerror="this.parentNode.remove()"></button>`).join('')}</div>`:'')+`</div>`}
 const ph=(u,a)=>({u,a});
@@ -542,22 +595,22 @@ const ACT={
 };
 $('#acts').innerHTML=Object.entries(ACT).map(([k,a])=>`<button class="card" data-act="${k}"><div class="photo"><img alt="${a.t}" loading="lazy" src="${a.img[0].u}" style="object-position:50% 45%" onerror="this.remove()"></div><div class="t"><h3>${a.t}</h3><p>${a.sub}</p><span class="more">Découvrir →</span></div></button>`).join('');
 function openAct(k){const a=ACT[k];
- $('#pa').innerHTML=`<div class="phead"><b>${a.t}</b><button class="ico" data-close aria-label="Fermer"><svg class="ic"><use href="#i-x"/></svg></button></div><div class="pbody">
+ $('#pa').innerHTML=`${PH(a.t)}<div class="pbody">
  ${gal(a.img)}<div class="tags">${a.tags.map(t=>`<span class="tag">${t}</span>`).join('')}</div>
  <p style="font-size:1.05rem">${a.hook}</p>
  ${a.list?`<div><h3 style="margin-bottom:10px">À ne pas manquer</h3><ul class="bul">${a.list.map(x=>`<li>${x}</li>`).join('')}</ul></div>`:''}
- ${a.rest?`<div><div class="chipsrow" style="margin-bottom:10px"><button class="on" data-f="all">Tout</button><button data-f="plage">Plage</button><button data-f="village">Village</button><button data-f="monde">Cuisine du monde</button></div><div class="rest">${a.rest.map(r=>`<div class="r" data-t="${r[1]}"><div><b>${r[0]}</b><small>${r[2]}</small></div><a target="_blank" rel="noopener" href="${MAPQ(r[0].replace(/ · /g,' ')+' Le Lavandou')}">Itinéraire</a></div>`).join('')}</div></div>`:''}
+ ${a.rest?`<div><div class="chipsrow" style="margin-bottom:10px"><button class="on" data-f="all">Tout</button><button data-f="plage">Plage</button><button data-f="village">Village</button><button data-f="monde">Cuisine du monde</button></div><div class="rest">${a.rest.map(r=>`<div class="r" data-t="${r[1]}"><div><b>${r[0]}</b><small>${r[2]}</small></div><a target="_blank" rel="noopener" href="${MAPQ(r[0].replace(/ · /g,' ')+' Le Lavandou')}"${ITN(r[0].replace(/ · /g,' ')+' Le Lavandou')}>Itinéraire</a></div>`).join('')}</div></div>`:''}
  ${a.kv?`<div class="kv">${a.kv.map(x=>`<div><small>${x[0]}</small>${x[1]}</div>`).join('')}</div>`:''}
- <div class="cta">${a.links.map((l,i)=>`<a class="btn ${i?'btn-line':'btn-gold'}" target="_blank" rel="noopener" href="${l[1]}">${l[0]}</a>`).join('')}</div>
+ <div class="cta">${a.links.map((l,i)=>`<a class="btn ${i?'btn-line':'btn-gold'}" target="_blank" rel="noopener" href="${l[1]}"${l[0]==='Itinéraire'?ITN(new URL(l[1]).searchParams.get('query')):''}>${l[0]}</a>`).join('')}</div>
  <p class="credit">${a.cr}</p></div>`;
  $('#pa').scrollTop=0;openP('#pa')}
 const BASE='https://azurmareresidence.com/wp-content/uploads/';
 const dl=(t,sub,url,icon='doc')=>`<div class="dl">${IC(icon)}<div><b>${t}</b><small>${sub}</small></div><div class="acts"><a class="btn btn-gold" href="${url}" target="_blank" rel="noopener" download>Télécharger</a><button class="btn btn-line" data-pv="${url}">Aperçu</button></div><div class="pv"></div></div>`;
 const tel=n=>'tel:+33'+n.replace(/\D/g,'').replace(/^0/,'');
-const NUMS=[['Urgences',[['Urgence européenne','112'],['SAMU','15'],['Police','17'],['Pompiers','18'],['Sauvetage en mer (CROSS)','196']],1],
+const NUMS=[['Urgences',[['SAMU','15'],['Police','17'],['Pompiers','18'],['Sauvetage en mer (CROSS)','196']],1],
  ['Santé',[['SOS Médecins','04 94 14 33 33'],['Pharmacies de garde','3237'],['Urgences dentaires du Var','118 418'],['Centre antipoison','04 91 75 25 25'],['SOS Vétérinaires','04 27 04 02 70']]],
  ['Sécurité',[['Gendarmerie du Var','04 94 46 73 00'],['Gendarmerie maritime','04 94 02 81 00'],['Protection civile du Var','04 94 91 08 83'],['Poste de secours, plage du Lavandou','07 84 50 31 18']]],
- ['Autres services',[['Urgences aéronautiques','191'],['Urgence sociale, sans-abri','115'],['Enfance maltraitée','119'],['Disparition d\'un enfant','116 000'],['Urgence par SMS (sourds et malentendants)','114'],['Canicule, info service','0800 866 866']]]];
+ ['Autres services',[['Urgences aéronautiques','191'],['Urgence sociale, sans-abri','115'],['Enfance maltraitée','119'],['Disparition d\'un enfant','116 000'],['Canicule, info service','0800 866 866']]]];
 const RES={
  acces:{t:'Plan d\'accès',ic:'pin',d:'Venir et se garer facilement',tag:'Plan',html:()=>`
   ${gal([ph(OG('2023/02/Plan1_Saint-Clair.png',1200),'Plan de Saint-Clair'),ph(OG('2023/02/Plan2_Saint-Clair.png',1200),'Plan de la résidence')])}
@@ -605,9 +658,9 @@ const RES={
   <h3 class="s">Activités nautiques</h3><ul class="bul"><li><b>Balades en mer</b> : traversées, croisières, expéditions et promenades sur la Côte d'Azur.</li><li><b>Plongée sous-marine</b> : découvertes des fonds marins méditerranéens.</li><li><b>Sports nautiques</b> : paddle, wakeboard, jet ski, parachute ascensionnel, pédal'eau ou ski nautique.</li></ul>
   <h3 class="s">Votre séjour en un coup d'œil</h3><div class="chips"><span>Bord de mer</span><span>Massifs montagneux</span><span>Plages de sable fin</span><span>Région ensoleillée</span><span>Espaces naturels</span><span>Paysages méditerranéens</span><span>Ville du Lavandou</span></div>
   <div class="cta"><a class="btn btn-gold" href="#activites" data-close>Voir les activités</a></div><p class="credit">Source : office de tourisme du Lavandou.</p>`},
- nums:{t:'Numéros utiles',ic:'alert',d:'Urgences, santé et sécurité',tag:'Urgences',html:()=>NUMS.map(g=>`<h3 class="s">${g[0]}</h3><div class="numg">${g[1].map(n=>`<a class="num ${g[2]?'urg':''}" href="${tel(n[1])}"><span>${n[0]}</span><b>${n[1]}</b></a>`).join('')}</div>`).join('')+`<p class="credit">Appuyez sur un numéro pour appeler depuis votre téléphone.</p>`}};
+ nums:{t:'Numéros utiles',ic:'alert',d:'Urgences, santé et sécurité',tag:'Urgences',html:()=>`<div class="feat"><a class="fe" href="tel:112"><b>112</b><span><strong>Urgence européenne</strong><small>Fonctionne même téléphone verrouillé, sans carte SIM, et sur n'importe quel réseau disponible, même sans la couverture de votre opérateur.</small></span></a><a class="fe deaf" href="sms:114"><b>114</b><span><strong>Sourds, malentendants et personnes qui ne peuvent pas parler</strong><small>Numéro d'urgence national accessible par SMS, fax, application ou visio. Un simple message suffit pour alerter les secours.</small></span></a></div>`+NUMS.map(g=>`<h3 class="s">${g[0]}</h3><div class="numg">${g[1].map(n=>`<a class="num ${g[2]?'urg':''}" href="${tel(n[1])}"><span>${n[0]}</span><b>${n[1]}</b></a>`).join('')}</div>`).join('')+`<p class="credit">Appuyez sur un numéro pour appeler depuis votre téléphone.</p>`}};
 $('#rtiles').innerHTML=Object.entries(RES).map(([k,r])=>`<button class="rt" data-res="${k}">${IC(r.ic)}<em>${r.tag}</em><b>${r.t}</b><span>${r.d}</span></button>`).join('');
-function openRes(k){const r=RES[k];$('#pa').innerHTML=`<div class="phead"><b>${r.t}</b><button class="ico" data-close aria-label="Fermer"><svg class="ic"><use href="#i-x"/></svg></button></div><div class="pbody">${r.html()}</div>`;$('#pa').scrollTop=0;openP('#pa')}
+function openRes(k){const r=RES[k];$('#pa').innerHTML=`${PH(r.t)}<div class="pbody">${r.html()}</div>`;$('#pa').scrollTop=0;openP('#pa')}
 const T={T1:{w:[620,690,780,690,620],d:110},T2:{w:[660,770,830,770,660],d:130},T3:{w:[990,1110,1290,1110,990],d:160}};
 const B=[[4,25,5,13],[5,13,6,4],[6,4,8,22],[8,22,9,5],[9,5,10,24]];
 function per(dt){const v=(dt.getMonth()+1)*100+dt.getDate();for(let i=0;i<B.length;i++){const[a,b,c,e]=B[i];if(v>=a*100+b&&v<c*100+e)return i}return -1}
