@@ -97,7 +97,7 @@ section{padding:clamp(44px,6vw,84px) 0}
 .engine input,.engine select,.f input,.f textarea{padding:.7rem .85rem;border-radius:12px;border:1.5px solid var(--line);font:500 .98rem var(--body);background:var(--bg);color:var(--ink);width:100%}
 .quote{grid-column:1/-1;border-top:1px dashed var(--line);padding-top:12px;display:none;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}.quote.on{display:flex}
 .quote .tot{font-family:var(--display);font-size:1.9rem;color:var(--azur)}.quote small{color:var(--muted);display:block;max-width:42rem}
-@media(max-width:900px){.engine{grid-template-columns:1fr 1fr}.engine .btn{grid-column:1/-1}}
+@media(max-width:900px){.engine{grid-template-columns:1fr 1fr}.engine .btn{grid-column:1/-1}}.engine>*{min-width:0}.engine input,.engine select{min-width:0;max-width:100%}@media(max-width:400px){.engine{grid-template-columns:1fr}}
 .split{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(24px,5vw,64px);align-items:center}
 .split h2{margin:8px 0 12px}.split p{color:var(--muted);max-width:34rem}
 .media{border-radius:var(--r);aspect-ratio:4/5;box-shadow:var(--shadow)}
