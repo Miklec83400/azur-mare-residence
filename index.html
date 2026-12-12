@@ -42,16 +42,16 @@ h1{font-size:clamp(2.5rem,6.5vw,4.8rem)}h2{font-size:clamp(1.7rem,3.2vw,2.5rem)}
 .btn-line{border:1.5px solid currentColor;background:transparent;color:var(--ink)}
 .ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
 header{position:fixed;inset:0 0 auto 0;z-index:50;background:var(--hdr);backdrop-filter:blur(12px);box-shadow:0 2px 18px rgba(14,58,82,.1)}
-.bar{display:flex;align-items:center;justify-content:space-between;height:77px;gap:14px}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:9px;padding-bottom:9px}
 .logo{display:flex;align-items:center;color:var(--logo)!important;text-decoration:none}
-.lg{height:73px;width:auto;display:block;color:var(--logo)}
+.lg{height:60px;width:auto;display:block;color:var(--logo)}
 nav.main{display:flex;gap:2px}
 nav.main a{white-space:nowrap;padding:.5rem .8rem;border-radius:999px;text-decoration:none;font-weight:600;font-size:.88rem;color:var(--ink)}
 nav.main a:hover,nav.main a.on{background:var(--gold);color:var(--on-gold)}
 .tools{display:flex;gap:8px;align-items:center}
 .ico{width:42px;height:42px;border-radius:50%;border:0;background:var(--soft);color:var(--ink);cursor:pointer;display:grid;place-items:center}
 .burger{display:none}
-@media(max-width:1020px){nav.main,.tools .btn{display:none}.burger{display:grid}.bar{height:69px}.lg{height:65px}}
+@media(max-width:1020px){nav.main,.tools .btn{display:none}.burger{display:grid}.lg{height:46px}.tools{gap:8px}.tools .ico{width:46px;height:46px}.bar{padding-top:9px;padding-bottom:9px}}
 .veil{position:fixed;inset:0;background:rgba(8,24,34,.5);z-index:60;opacity:0;pointer-events:none;transition:opacity .25s}
 .veil.open{opacity:1;pointer-events:auto}
 .panel{position:fixed;inset:0 0 0 auto;width:min(420px,92vw);background:var(--card);color:var(--ink);z-index:70;transform:translateX(105%);transition:transform .3s cubic-bezier(.2,.8,.2,1);padding:22px;display:flex;flex-direction:column;gap:16px;overflow:auto;box-shadow:-20px 0 60px rgba(0,0,0,.3)}
@@ -301,7 +301,7 @@ body.pinned .sticky{right:calc(var(--pw) + 12px)}
 </svg>
 
 <header id="hd"><div class="wrap bar">
-  <a class="logo" href="#accueil" aria-label="Azur - Mare Résidence, accueil"><svg class="lg" viewBox="40 22 296 142" role="img"><use href="#logo"/></svg></a>
+  <a class="logo" href="#accueil" aria-label="Azur - Mare Résidence, accueil"><svg class="lg" viewBox="46 30 282 129" role="img"><use href="#logo"/></svg></a>
   <nav class="main" id="nav"></nav>
   <div class="tools">
     <button class="ico" id="bt" aria-label="Mode clair ou sombre"><svg class="ic"><use href="#i-theme"/></svg></button>
@@ -455,7 +455,7 @@ body.pinned .sticky{right:calc(var(--pw) + 12px)}
 </main>
 
 <footer><div class="wrap"><div class="fg">
-  <div><svg class="lg" viewBox="40 22 296 142" style="color:#d6c293;height:84px" role="img" aria-label="Azur - Mare"><use href="#logo"/></svg><p style="margin-top:8px">Chemin des Naiades<br>Saint-Clair, 83980 Le Lavandou</p></div>
+  <div><svg class="lg" viewBox="46 30 282 129" style="color:#d6c293;height:84px" role="img" aria-label="Azur - Mare"><use href="#logo"/></svg><p style="margin-top:8px">Chemin des Naiades<br>Saint-Clair, 83980 Le Lavandou</p></div>
   <div><h4>Explorer</h4><a href="#appartements">Appartements</a><a href="#activites">Activités</a><a href="#localisation">Localisation</a></div>
   <div><h4>Séjourner</h4><a href="#tarifs">Tarifs</a><a href="#contact">Contact</a><a href="#residents">Espace résidents</a></div>
   <div><h4>Nous joindre</h4><a href="tel:+33494461502">04 94 46 15 02</a><a href="tel:+33670327443">06 70 32 74 43</a><a href="mailto:azurmare@groupepbi.immo">azurmare@groupepbi.immo</a></div>
@@ -471,7 +471,7 @@ const U='https://i0.wp.com/azurmareresidence.com/wp-content/uploads/';
 const OG=(p,w=1000)=>U+p+'?w='+w+'&ssl=1';
 const WM=n=>'https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(n)+'?width=1100';
 const IC=n=>`<svg class="ic"><use href="#i-${n}"/></svg>`;
-const P=[['accueil','Accueil'],['appartements','Appartements'],['activites','Activités'],['localisation','Localisation'],['tarifs','Tarifs'],['contact','Contact'],['residents','Espace résidents']];
+const P=[['accueil','Accueil'],['appartements','Appartements'],['tarifs','Tarifs'],['activites','Activités'],['localisation','Localisation'],['contact','Contact'],['residents','Espace résidents']];
 $('#nav').innerHTML=P.map(p=>`<a href="#${p[0]}" data-p="${p[0]}">${p[1]}</a>`).join('');
 $('#nav2').innerHTML=P.map(p=>`<a href="#${p[0]}" data-p="${p[0]}" data-close>${p[1]}</a>`).join('');
 function setTheme(t){document.documentElement.setAttribute('data-theme',t);try{localStorage.setItem('am-theme',t)}catch(e){}}
