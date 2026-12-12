@@ -235,11 +235,21 @@ footer a{display:block;text-decoration:none;padding:3px 0;opacity:.85}footer a:h
 .pbody h3.s{font-size:1.05rem;margin:2px 0 -6px}
 @media print{body *{visibility:hidden}#pa,#pa *{visibility:visible}#pa{position:absolute;inset:0;width:100%;transform:none;box-shadow:none;overflow:visible;background:#fff;color:#000}#pa .ico,#pa .cta,#pa .acts{display:none}}
 @media (prefers-reduced-motion:reduce){.hero .photo img{animation:none}.rv{opacity:1;translate:none}}
+
+.rcard span{line-height:1.55;display:block}.rcard i{font-style:normal}.nw{white-space:nowrap}
+.rcard b{margin-bottom:2px}
+.cond div{display:grid;align-content:start;gap:4px;border-left:3px solid var(--gold);padding:16px 18px}
+.cond b{font-family:var(--display);font-size:1.05rem;margin:0}.cond p{color:var(--muted);font-size:.93rem;line-height:1.55}
+.fn{font-size:.78rem;color:var(--muted);line-height:1.5;margin-top:14px}
+.gm{border:1px solid color-mix(in srgb,var(--gold) 60%,transparent);padding:4px;background:var(--card)!important}
+.gm img{border-radius:calc(var(--r) - 5px)}
+.gt button{border-radius:10px}
+.lb img{border:3px solid rgba(255,255,255,.85)}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-<symbol id="logo" viewBox="0 0 377 189"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M50 96V32H116"/><path d="M326 92V156H261"/><path d="M138 98a50 50 0 0 1 100 0" opacity=".45"/><path d="M146 98q42 30 84 0" opacity=".35"/><path d="M188 34v14M155 44l7 12M221 44l-7 12M130 66l12 7M246 66l-12 7M114 92h14M248 92h14"/></g><text x="188" y="110" text-anchor="middle" font-family="Montserrat,Manrope,sans-serif" font-weight="700" font-size="39" letter-spacing="3.2" fill="currentColor">AZUR MARE</text><text x="188" y="132" text-anchor="middle" font-family="Montserrat,Manrope,sans-serif" font-weight="600" font-size="12.5" letter-spacing="2" fill="currentColor">LOCATIONS VACANCES</text><g fill="currentColor"><path id="st" d="M164 138l2.4 5 5.6.7-4.1 3.8 1.1 5.5-5-2.8-5 2.8 1.1-5.5-4.1-3.8 5.6-.7z" transform="translate(24 -3) scale(.9)"/><use href="#st" x="24"/><use href="#st" x="48"/></g></symbol>
+<symbol id="logo" viewBox="0 0 377 189"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M50 96V32H116"/><path d="M326 92V156H261"/><path d="M138 98a50 50 0 0 1 100 0" opacity=".45"/><path d="M146 98q42 30 84 0" opacity=".35"/><path d="M188 34v14M155 44l7 12M221 44l-7 12M130 66l12 7M246 66l-12 7M114 92h14M248 92h14"/></g><text x="188" y="110" text-anchor="middle" font-family="Montserrat,Manrope,sans-serif" font-weight="700" font-size="39" letter-spacing="3.2" fill="currentColor">AZUR MARE</text><text x="188" y="132" text-anchor="middle" font-family="Montserrat,Manrope,sans-serif" font-weight="600" font-size="12.5" letter-spacing="2" fill="currentColor">LOCATIONS VACANCES</text><g fill="currentColor"><path id="st" d="M164 138l2.4 5 5.6.7-4.1 3.8 1.1 5.5-5-2.8-5 2.8 1.1-5.5-4.1-3.8 5.6-.7z" transform="translate(24 -3) scale(.9)"/><use href="#st" x="24"/><use href="#st" x="48"/></g></symbol>
 <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
 <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
 <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
@@ -264,7 +274,7 @@ footer a{display:block;text-decoration:none;padding:3px 0;opacity:.85}footer a:h
 </svg>
 
 <header id="hd"><div class="wrap bar">
-  <a class="logo" href="#accueil" aria-label="Azur - Mare Résidence, accueil"><svg class="lg" viewBox="40 22 296 142" role="img"><use href="#logo"/></svg></a>
+  <a class="logo" href="#accueil" aria-label="Azur - Mare Résidence, accueil"><svg class="lg" viewBox="40 22 296 142" role="img"><use href="#logo"/></svg></a>
   <nav class="main" id="nav"></nav>
   <div class="tools">
     <button class="ico" id="bt" aria-label="Mode clair ou sombre"><svg class="ic"><use href="#i-theme"/></svg></button>
@@ -295,7 +305,7 @@ footer a{display:block;text-decoration:none;padding:3px 0;opacity:.85}footer a:h
   <div class="search wrap"><form class="engine" id="eng">
     <label>Arrivée<input type="date" id="d1" required></label>
     <label>Départ<input type="date" id="d2" required></label>
-    <label>Logement<select id="ty"><option value="T1">T1 · 32 m² · 3 pers.</option><option value="T2">T2 · 41 m² · 4 pers.</option><option value="T3">T3 · 64 m² · 5 pers.</option></select></label>
+    <label>Logement<select id="ty"><option value="T1">T1 · 32 m² · 3 pers.</option><option value="T2">T2 · 41 m² · 4 pers.</option><option value="T3">T3 · 64 m² · 5 pers.</option></select></label>
     <label>Voyageurs<select id="px"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option></select></label>
     <button class="btn btn-gold" type="submit">Estimer mon séjour</button>
     <div class="quote" id="qt"></div></form></div>
@@ -311,7 +321,7 @@ footer a{display:block;text-decoration:none;padding:3px 0;opacity:.85}footer a:h
     <div class="strip">
       <div class="tile zm"><div class="photo"><img alt="Parking ombragé" loading="lazy" src="https://i0.wp.com/azurmareresidence.com/wp-content/uploads/2022/05/IMG_0544-rotated.jpeg?w=700&ssl=1" onerror="this.remove()"></div><div><b>Parking</b><span>Abris ombragés dans le jardin</span></div></div>
       <div class="tile zm"><div class="photo"><img alt="Terrain de pétanque" loading="lazy" src="https://i0.wp.com/azurmareresidence.com/wp-content/uploads/2022/05/PETANQUE-3-rotated.jpeg?w=700&ssl=1" onerror="this.remove()"></div><div><b>Pétanque</b><span>À 100 m, centre de Saint-Clair</span></div></div>
-      <div class="tile zm"><div class="photo"><img alt="Chapelle de Saint-Clair" loading="lazy" src="https://i0.wp.com/azurmareresidence.com/wp-content/uploads/2022/05/IMG_1213-rotated.jpeg?w=700&ssl=1" onerror="this.remove()"></div><div><b>Centre-ville</b><span>20 min à pied, 6 min en voiture</span></div></div>
+      <div class="tile zm"><div class="photo"><img alt="Chapelle de Saint-Clair" loading="lazy" src="https://i0.wp.com/azurmareresidence.com/wp-content/uploads/2022/05/IMG_1213-rotated.jpeg?w=700&ssl=1" onerror="this.remove()"></div><div><b>Centre-ville</b><span>20 min à pied, 6 min en voiture</span></div></div>
       <div class="tile zm"><div class="photo"><img alt="Chemin vers la plage" loading="lazy" src="https://i0.wp.com/azurmareresidence.com/wp-content/uploads/2022/05/IMG_0569-rotated.jpeg?w=700&ssl=1" onerror="this.remove()"></div><div><b>Plage</b><span>Chemin privé depuis le jardin</span></div></div>
     </div></div></section>
 
@@ -321,7 +331,7 @@ footer a{display:block;text-decoration:none;padding:3px 0;opacity:.85}footer a:h
     <div class="photo media zm" style="aspect-ratio:4/3"><img alt="Clés de la résidence" loading="lazy" src="https://i0.wp.com/azurmareresidence.com/wp-content/uploads/2023/03/Clef_Azur-Mare.jpeg?w=1000&ssl=1" onerror="this.remove()"></div></div></section>
 
   <section><div class="wrap"><div class="cards">
-    <a class="card" href="#appartements"><div class="photo"><img alt="Vue sur Saint-Clair" loading="lazy" src="https://i0.wp.com/azurmareresidence.com/wp-content/uploads/2023/03/Vue_Saint-Clair.jpg?w=800&ssl=1" onerror="this.remove()" style="object-position:50% 40%"></div><div class="t"><h3>Appartements</h3><p>Du T1 au T3, de 32 à 64 m², climatisés et équipés.</p><span class="more">En savoir plus →</span></div></a>
+    <a class="card" href="#appartements"><div class="photo"><img alt="Vue sur Saint-Clair" loading="lazy" src="https://i0.wp.com/azurmareresidence.com/wp-content/uploads/2023/03/Vue_Saint-Clair.jpg?w=800&ssl=1" onerror="this.remove()" style="object-position:50% 40%"></div><div class="t"><h3>Appartements</h3><p>Du T1 au T3, de 32 à 64 m², climatisés et équipés.</p><span class="more">En savoir plus →</span></div></a>
     <a class="card" href="#activites"><div class="photo"><img alt="Promenade au Lavandou" loading="lazy" src="https://i0.wp.com/azurmareresidence.com/wp-content/uploads/2023/03/Promenade_Lavandou.jpg?w=800&ssl=1" onerror="this.remove()" style="object-position:50% 35%"></div><div class="t"><h3>Activités</h3><p>Îles d'Or, Bormes-les-Mimosas, Brégançon, Rayol.</p><span class="more">En savoir plus →</span></div></a>
     <a class="card" href="#localisation"><div class="photo"><img alt="Architecture du Lavandou" loading="lazy" src="https://i0.wp.com/azurmareresidence.com/wp-content/uploads/2023/02/Architecture_Lavandou.jpg?w=800&ssl=1" onerror="this.remove()" style="object-position:50% 40%"></div><div class="t"><h3>Localisation</h3><p>Entre la mer et le massif des Maures.</p><span class="more">En savoir plus →</span></div></a>
   </div></div></section>
@@ -333,9 +343,9 @@ footer a{display:block;text-decoration:none;padding:3px 0;opacity:.85}footer a:h
     <h2 style="margin:44px 0 16px;font-size:1.5rem">À proximité</h2>
     <div class="facts">
       <div class="fact"><svg class="ic"><use href="#i-sea"/></svg><div><b>150 m</b><span>de la plage</span></div></div>
-      <div class="fact"><svg class="ic"><use href="#i-city"/></svg><div><b>2 km</b><span>du centre-ville</span></div></div>
-      <div class="fact"><svg class="ic"><use href="#i-plane"/></svg><div><b>30 min</b><span>de l'aéroport</span></div></div>
-      <div class="fact"><svg class="ic"><use href="#i-train"/></svg><div><b>40 min</b><span>de la gare TGV</span></div></div></div></div></section>
+      <div class="fact"><svg class="ic"><use href="#i-city"/></svg><div><b>2 km</b><span>du centre-ville</span></div></div>
+      <div class="fact"><svg class="ic"><use href="#i-plane"/></svg><div><b>30 min</b><span>de l'aéroport</span></div></div>
+      <div class="fact"><svg class="ic"><use href="#i-train"/></svg><div><b>40 min</b><span>de la gare TGV</span></div></div></div></div></section>
 </div>
 
 <div class="view" id="v-activites">
@@ -368,27 +378,28 @@ footer a{display:block;text-decoration:none;padding:3px 0;opacity:.85}footer a:h
 </div>
 
 <div class="view" id="v-tarifs">
-  <div class="pagehead"><div class="photo"><img alt="" src="https://i0.wp.com/azurmareresidence.com/wp-content/uploads/2022/05/panoramic-g5d8cb2cbf_1920.jpg?w=1800&ssl=1" onerror="this.remove()"></div><div class="wrap"><span class="eyebrow">Tarifs</span><h1>Tarifs et conditions</h1><p>À partir de 620 € la semaine, d'avril à octobre. Prix 2026 hors taxe de séjour.</p></div></div>
+  <div class="pagehead"><div class="photo"><img alt="" src="https://i0.wp.com/azurmareresidence.com/wp-content/uploads/2022/05/panoramic-g5d8cb2cbf_1920.jpg?w=1800&ssl=1" onerror="this.remove()"></div><div class="wrap"><span class="eyebrow">Tarifs</span><h1>Tarifs et conditions</h1><p>À partir de 620 €* la semaine, d'avril à octobre. Prix 2026 hors taxe de séjour.</p></div></div>
   <section><div class="wrap">
     <div class="tw"><table><thead><tr><th>Période</th><th>T1 semaine</th><th>T1 4 nuits</th><th>T2 semaine</th><th>T2 4 nuits</th><th>T3 semaine</th><th>T3 4 nuits</th></tr></thead><tbody>
-      <tr><td>25 avr. – 13 juin</td><td>620 €</td><td>110 €/nuit</td><td>660 €</td><td>130 €/nuit</td><td>990 €</td><td>160 €/nuit</td></tr>
-      <tr class="peak"><td>13 juin – 4 juil.</td><td>690 €</td><td>–</td><td>770 €</td><td>–</td><td>1 110 €</td><td>–</td></tr>
-      <tr class="peak"><td>4 juil. – 22 août</td><td>780 €</td><td>–</td><td>830 €</td><td>–</td><td>1 290 €</td><td>–</td></tr>
-      <tr><td>22 août – 5 sept.</td><td>690 €</td><td>110 €/nuit</td><td>770 €</td><td>130 €/nuit</td><td>1 110 €</td><td>160 €/nuit</td></tr>
-      <tr><td>5 sept. – 24 oct.</td><td>620 €</td><td>110 €/nuit</td><td>660 €</td><td>130 €/nuit</td><td>990 €</td><td>160 €/nuit</td></tr></tbody></table></div>
+      <tr><td>25 avr. – 13 juin</td><td>620 €</td><td>110 €/nuit</td><td>660 €</td><td>130 €/nuit</td><td>990 €</td><td>160 €/nuit</td></tr>
+      <tr class="peak"><td>13 juin – 4 juil.</td><td>690 €</td><td>–</td><td>770 €</td><td>–</td><td>1 110 €</td><td>–</td></tr>
+      <tr class="peak"><td>4 juil. – 22 août</td><td>780 €</td><td>–</td><td>830 €</td><td>–</td><td>1 290 €</td><td>–</td></tr>
+      <tr><td>22 août – 5 sept.</td><td>690 €</td><td>110 €/nuit</td><td>770 €</td><td>130 €/nuit</td><td>1 110 €</td><td>160 €/nuit</td></tr>
+      <tr><td>5 sept. – 24 oct.</td><td>620 €</td><td>110 €/nuit</td><td>660 €</td><td>130 €/nuit</td><td>990 €</td><td>160 €/nuit</td></tr></tbody></table></div>
+    <p class="fn" style="margin-top:10px">* Tarifs 2026 en cours d'actualisation : ils seront mis à jour prochainement.</p>
     <div class="cond">
-      <div><b>Horaires</b>Arrivée à partir de 15 h, départ jusqu'à 10 h. Samedi au samedi en haute et très haute saison. Minimum 4 nuits le reste de l'année.</div>
-      <div><b>Frais</b>Frais de dossier 20 €. Taxe de séjour en plus, calculée au réel selon le nombre de personnes et leur âge.</div>
-      <div><b>Paiement</b>Arrhes de 25 % à la réservation, non remboursables. Solde 30 jours avant l'arrivée, sans rappel.</div>
-      <div><b>Dépôt de garantie</b>500 € (T1, T2) ou 1 000 € (T3), non encaissé, sécurisé via SWIKLY.</div>
-      <div><b>Animaux</b>Acceptés sur accord préalable.</div>
-      <div><b>Départ anticipé</b>Le séjour reste intégralement dû.</div></div>
+      <div><b>Horaires</b><p>Arrivée à partir de 15 h, départ jusqu'à 10 h. Samedi au samedi en haute et très haute saison. Minimum 4 nuits le reste de l'année.</p></div>
+      <div><b>Frais</b><p>Frais de dossier 20 €. Taxe de séjour en plus, calculée au réel selon le nombre de personnes et leur âge.</p></div>
+      <div><b>Paiement</b><p>Arrhes de 25 % à la réservation, non remboursables. Solde 30 jours avant l'arrivée, sans rappel.</p></div>
+      <div><b>Dépôt de garantie</b><p>500 € (T1, T2) ou 1 000 € (T3), non encaissé, sécurisé via SWIKLY.</p></div>
+      <div><b>Animaux</b><p>Acceptés sur accord préalable.</p></div>
+      <div><b>Départ anticipé</b><p>Le séjour reste intégralement dû.</p></div></div>
     <div class="cta" style="margin-top:24px"><a class="btn btn-gold" href="#accueil">Estimer mon séjour</a><a class="btn btn-deep" href="#contact">Demander une réservation</a></div>
   </div></section>
 </div>
 
 <div class="view" id="v-contact">
-  <div class="pagehead"><div class="photo"><img alt="" src="https://i0.wp.com/azurmareresidence.com/wp-content/uploads/2022/05/panoramic-g5d8cb2cbf_1920.jpg?w=1800&ssl=1" onerror="this.remove()"></div><div class="wrap"><span class="eyebrow">Contact, accès, réservation</span><h1>Parlons de votre séjour</h1><p>Réponse du lundi au vendredi, de 9 h à 12 h.</p></div></div>
+  <div class="pagehead"><div class="photo"><img alt="" src="https://i0.wp.com/azurmareresidence.com/wp-content/uploads/2022/05/panoramic-g5d8cb2cbf_1920.jpg?w=1800&ssl=1" onerror="this.remove()"></div><div class="wrap"><span class="eyebrow">Contact, accès, réservation</span><h1>Parlons de votre séjour</h1><p>Réponse du lundi au vendredi, de 9 h à 12 h.</p></div></div>
   <section style="padding-top:36px"><div class="wrap"><div class="two">
     <form class="f" id="cf"><div class="g2"><label>Nom *<input id="cn" required autocomplete="name"></label><label>E-mail *<input id="ce" type="email" required autocomplete="email"></label></div><label>Téléphone<input id="cp" type="tel" autocomplete="tel"></label><label>Message *<textarea id="cm" required placeholder="Dates, type d'appartement, nombre de personnes…"></textarea></label>
       <button class="btn btn-gold" type="submit">Envoyer</button><small id="cs" style="color:var(--muted)"></small></form>
@@ -406,9 +417,9 @@ footer a{display:block;text-decoration:none;padding:3px 0;opacity:.85}footer a:h
 <div class="view" id="v-residents">
   <div class="pagehead" style="min-height:190px;padding-bottom:24px"><div class="photo"><img alt="" src="https://i0.wp.com/azurmareresidence.com/wp-content/uploads/2022/05/panoramic-g5d8cb2cbf_1920.jpg?w=1800&ssl=1" onerror="this.remove()"></div><div class="wrap"><span class="eyebrow">Espace résidents</span><h1>Votre séjour, pas à pas</h1><p>Tout ce qu'il faut savoir pour profiter de votre appartement.</p></div></div>
   <section style="padding-top:28px"><div class="wrap">
-    <div class="notice"><svg class="ic"><use href="#i-check"/></svg><div><b>Bienvenue !</b> À votre arrivée, vous avez 48 h pour signaler tout désordre ou problème et vérifier l'inventaire de l'appartement.</div><div class="cta"><a class="btn btn-gold" href="tel:+33620341028">Laisser un message</a><a class="btn btn-line" href="mailto:azurmare@groupepbi.immo">Envoyer un mail</a></div></div>
+    <div class="notice"><svg class="ic"><use href="#i-check"/></svg><div><b>Bienvenue !</b> À votre arrivée, vous avez 48 h pour signaler tout désordre ou problème et vérifier l'inventaire de l'appartement.</div><div class="cta"><a class="btn btn-gold" href="tel:+33620341028">Laisser un message</a><a class="btn btn-line" href="mailto:azurmare@groupepbi.immo">Envoyer un mail</a></div></div>
     <div class="rgrid">
-      <div class="rcard"><svg class="ic"><use href="#i-clock"/></svg><div><b>Bureau d'accueil</b><span>De mai à octobre : mercredi matin, samedi 8 h-12 h et 14 h-18 h.</span></div></div>
+      <div class="rcard"><svg class="ic"><use href="#i-clock"/></svg><div><b>Bureau d'accueil</b><span>De mai à octobre<br>Mercredi matin<br>Samedi <i class="nw">8 h–12 h</i> et <i class="nw">14 h–18 h</i></span></div></div>
       <div class="rcard"><svg class="ic"><use href="#i-alert"/></svg><div><b>Urgence ou renseignement</b><span><a href="tel:+33670327473" style="font-weight:700;color:var(--azur)">06 70 32 74 73</a></span></div></div>
       <div class="rcard"><svg class="ic"><use href="#i-phone"/></svg><div><b>Laisser un message</b><span><a href="tel:+33620341028" style="font-weight:700;color:var(--azur)">06 20 34 10 28</a></span></div></div></div>
     <div class="rtiles" id="rtiles"></div>
@@ -417,7 +428,7 @@ footer a{display:block;text-decoration:none;padding:3px 0;opacity:.85}footer a:h
 </main>
 
 <footer><div class="wrap"><div class="fg">
-  <div><svg class="lg" viewBox="40 22 296 142" style="color:#d6c293;height:84px" role="img" aria-label="Azur - Mare"><use href="#logo"/></svg><p style="margin-top:8px">Chemin des Naiades<br>Saint-Clair, 83980 Le Lavandou</p></div>
+  <div><svg class="lg" viewBox="40 22 296 142" style="color:#d6c293;height:84px" role="img" aria-label="Azur - Mare"><use href="#logo"/></svg><p style="margin-top:8px">Chemin des Naiades<br>Saint-Clair, 83980 Le Lavandou</p></div>
   <div><h4>Explorer</h4><a href="#appartements">Appartements</a><a href="#activites">Activités</a><a href="#localisation">Localisation</a></div>
   <div><h4>Séjourner</h4><a href="#tarifs">Tarifs</a><a href="#contact">Contact</a><a href="#residents">Espace résidents</a></div>
   <div><h4>Nous joindre</h4><a href="tel:+33494461502">04 94 46 15 02</a><a href="tel:+33670327443">06 70 32 74 43</a><a href="mailto:azurmare@groupepbi.immo">azurmare@groupepbi.immo</a></div>
@@ -462,23 +473,27 @@ document.addEventListener('click',e=>{
 addEventListener('keydown',e=>{if(e.key==='Escape'){closeLB();closeAll()}});
 function openLB(src,from){const lb=$('#lb'),im=lb.querySelector('img');src=src.replace(/w=\d+/,'w=1600');im.style.opacity=0;im.src=src;
  im.onload=()=>{lb.classList.add('on');lb.animate([{opacity:0},{opacity:1}],{duration:320,fill:'both'});const r=im.getBoundingClientRect();im.style.opacity=1;
-  if(from&&r.width){const f=from.getBoundingClientRect(),dx=f.left+f.width/2-(r.left+r.width/2),dy=f.top+f.height/2-(r.top+r.height/2),sc=Math.max(.2,Math.min(f.width/r.width,1));
-   im.animate([{transform:`translate(${dx}px,${dy}px) scale(${sc})`,opacity:.2,filter:'blur(6px)'},{transform:'none',opacity:1,filter:'blur(0)'}],{duration:520,easing:'cubic-bezier(.2,.8,.2,1)'})}
+  if(from&&r.width){const f=from.getBoundingClientRect(),dx=f.left+f.width/2-(r.left+r.width/2),dy=f.top+f.height/2-(r.top+r.height/2),sc=Math.max(.15,Math.min(f.width/r.width,1));
+   const crumpled='polygon(22% 18%,52% 26%,80% 20%,74% 52%,84% 82%,50% 70%,18% 84%,26% 52%)',flat='polygon(0 0,50% 0,100% 0,100% 50%,100% 100%,50% 100%,0 100%,0 50%)';
+   im.animate([{transform:`translate(${dx}px,${dy}px) scale(${sc}) perspective(900px) rotateX(55deg) rotateY(-30deg) rotate(-10deg)`,clipPath:crumpled,opacity:.3,filter:'blur(5px) brightness(1.4)'},
+    {transform:`translate(${dx*.25}px,${dy*.25}px) scale(${.55+sc*.3}) perspective(900px) rotateX(18deg) rotateY(-8deg) rotate(3deg)`,clipPath:'polygon(8% 6%,50% 10%,94% 4%,96% 50%,92% 94%,50% 96%,6% 92%,4% 50%)',opacity:.9,filter:'blur(1px) brightness(1.1)',offset:.55},
+    {transform:'none',clipPath:flat,opacity:1,filter:'blur(0) brightness(1)'}],{duration:900,easing:'cubic-bezier(.22,1.25,.36,1)'})}
   else im.animate([{transform:'scale(.92)',opacity:0},{transform:'none',opacity:1}],{duration:380,easing:'ease-out'})}}
 function closeLB(){const lb=$('#lb');if(!lb.classList.contains('on'))return;const a=lb.animate([{opacity:1},{opacity:0}],{duration:220});a.onfinish=()=>lb.classList.remove('on')}
 function gal(list,cls=''){return `<div class="gl ${cls}"><div class="gm photo"><img alt="${list[0].a}" src="${list[0].u}" onerror="this.remove()"></div>`+(list.length>1?`<div class="gt">${list.map((p,i)=>`<button class="${i?'':'on'}" aria-label="${p.a}"><img alt="" loading="lazy" src="${p.u}" data-big="${p.u}" onerror="this.parentNode.remove()"></button>`).join('')}</div>`:'')+`</div>`}
 const ph=(u,a)=>({u,a});
 const N=n=>OG('2025/09/image'+String(n).padStart(5,'0')+'.jpeg',1000);
 const APT={
- T1:{s:'32 m² · jusqu\'à 3 personnes',d:'14 appartements. Un lit double et un lit BZ : idéal pour 2 adultes et 1 enfant.',l:['Lit double et lit BZ','2 adultes et 1 enfant maximum'],i:[12,13,14,3]},
- T2:{s:'41 m² · jusqu\'à 4 personnes',d:'1 appartement avec une chambre séparée, pour 2 adultes et 2 enfants.',l:['Chambre séparée','2 adultes et 2 enfants'],i:[1,2,4,3]},
- T3:{s:'64 m² · jusqu\'à 5 personnes',d:'2 appartements avec deux chambres, pour 4 adultes et 2 enfants au plus.',l:['Deux chambres','4 adultes et 2 enfants au plus'],i:[5,6,7,8,9,10,11]}};
+ T1:{s:'32 m² · jusqu\'à 3 personnes',d:'14 appartements. Un lit double et un lit BZ : idéal pour 2 adultes et 1 enfant.',l:['Lit double et lit BZ','2 adultes et 1 enfant maximum'],i:[12,13,14,3]},
+ T2:{s:'41 m² · jusqu\'à 4 personnes',d:'1 appartement avec une chambre séparée, pour 2 adultes et 2 enfants.',l:['Chambre séparée','2 adultes et 2 enfants'],i:[1,2,4,3]},
+ T3:{s:'64 m² · jusqu\'à 5 personnes',d:'2 appartements avec deux chambres, pour 4 adultes et 2 enfants au plus.',l:['Deux chambres','4 adultes et 2 enfants au plus'],i:[5,6,7,8,9,10,11]}};
+const FN='<p class="fn">* Les photos vont être actualisées : la façade et les appartements ont été refaits, les nouvelles photos seront bientôt en ligne.</p>';
 const COM=['Cuisine équipée, plaque de cuisson','Four micro-ondes combiné, réfrigérateur-congélateur','Climatisation, télévision, wifi gratuit','Mobilier de jardin et abri de voiture'];
 function apt(k){const a=APT[k];
- $('#aptabs').innerHTML=Object.keys(APT).concat('F').map(x=>`<button class="tab ${x===k?'on':''}" data-k="${x}">${x==='F'?'Façade':x}</button>`).join('');
+ $('#aptabs').innerHTML=['F'].concat(Object.keys(APT)).map(x=>`<button class="tab ${x===k?'on':''}" data-k="${x}">${x==='F'?'Façade':x}</button>`).join('');
  const imgs=k==='F'?[ph(N(15),'Façade de la résidence'),ph(OG('2023/03/Vue_Saint-Clair.jpg'),'Vue sur Saint-Clair')]:a.i.map(n=>ph(N(n),'Appartement '+k));
- $('#apt').innerHTML=gal(imgs)+(k==='F'?`<div class="info"><h2 style="font-size:1.6rem">La résidence</h2><p style="margin-top:8px;color:var(--muted)">Façade de la résidence Azur - Mare, au cœur de Saint-Clair, avec son jardin privatif et ses abris ombragés.</p></div>`:`<div class="info"><span class="eyebrow">${a.s}</span><h2 style="font-size:1.8rem;margin-top:4px">${k}</h2><p style="margin-top:8px;color:var(--muted)">${a.d}</p><ul>${a.l.concat(COM).map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn btn-gold" href="#tarifs">Voir les tarifs</a></div>`)}
-$('#aptabs').onclick=e=>{const b=e.target.closest('[data-k]');if(b)apt(b.dataset.k)};apt('T1');
+ $('#apt').innerHTML=gal(imgs)+(k==='F'?`<div class="info"><h2 style="font-size:1.6rem">La résidence</h2><p style="margin-top:8px;color:var(--muted)">La façade de la résidence Azur - Mare, au cœur de Saint-Clair, a été refaite*. Elle ouvre sur un jardin privatif et des abris ombragés.</p>${FN}</div>`:`<div class="info"><span class="eyebrow">${a.s}*</span><h2 style="font-size:1.8rem;margin-top:4px">${k}</h2><p style="margin-top:8px;color:var(--muted)">${a.d}</p><ul>${a.l.concat(COM).map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn btn-gold" href="#tarifs">Voir les tarifs</a>${FN}</div>`)}
+$('#aptabs').onclick=e=>{const b=e.target.closest('[data-k]');if(b)apt(b.dataset.k)};apt('F');
 $('#gloc1').innerHTML=gal([ph(WM('Saint-Clair 2013 02.JPG'),'Plage de Saint-Clair'),ph(OG('2022/05/IMG_0569-rotated.jpeg'),'Chemin vers la plage'),ph(WM('Henri Edmond Cross La Plage de Saint-Clair.jpg'),'La plage de Saint-Clair, Henri-Edmond Cross'),ph(WM('Le Lavandou.jpg'),'Le Lavandou')],'vert');
 $('#gloc2').innerHTML=gal([ph(WM('Panoramique du Lavandou (2017).jpg'),'Panorama du Lavandou'),ph(OG('2023/02/Architecture_Lavandou.jpg'),'Architecture du Lavandou'),ph(WM('Le Lavandou - vue générale.jpg'),'Vue générale du Lavandou'),ph(WM('Bormes les Mimosas 2013 01.jpg'),'Bormes-les-Mimosas')],'vert');
 const MAPQ=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
@@ -494,22 +509,22 @@ const ACT={
   img:[ph(OG('2022/05/IMG_3372.jpg'),'Plage de Porquerolles'),ph(WM('Beach-Notre-Dame-Porquerolles.jpg'),'Plage Notre-Dame, Porquerolles'),ph(WM('Fort Sainte Agathe - Ile de Porquerolles.JPG'),'Fort Sainte-Agathe'),ph(WM('Port Cros 2013 01.jpg'),'Port-Cros')],
   cr:'Photos : site Azur-Mare ; PQR, Claude Jullien, VT98Fan (Wikimedia Commons, CC BY-SA).',
   hook:'Embarquez tout droit vers le paradis. Lézardez sur la plage Notre-Dame ou la plage d\'Argent, visitez Porquerolles à vélo, explorez les fonds marins protégés de Port-Cros et découvrez la plage du Langoustier et son sable noir.',
-  list:['<b>Plage Notre-Dame</b> : sable fin et eaux cristallines, élue parmi les plus belles plages d\'Europe. Comptez 1 h à pied du port, ou un trajet à vélo.','<b>Plage d\'Argent</b> : à environ 10 minutes à vélo du village, eau transparente et sable clair.','<b>Plage du Langoustier</b> : l\'étonnant sable noir, à l\'ouest de l\'île.','<b>Fort Sainte-Agathe</b> : le fort construit en 1531 sous François Ier domine le village, avec une exposition et un panorama sur toute l\'île.','<b>Le phare et le moulin du Bonheur</b> : belles randonnées jusqu\'à l\'esplanade du phare (1837).','<b>La Fondation Carmignac</b> : art contemporain dans un ancien mas entouré de vignes, à visiter pieds nus.','<b>Port-Cros</b> : île du Parc national, sentiers dans la forêt, snorkelling dans des eaux protégées.'],
-  kv:[['Traversée','Environ 1 h à 1 h 30 depuis Le Lavandou, en saison'],['Sur l\'île','Pas de voitures : louez un vélo dès l\'arrivée'],['Circuits vélo','Midi 45 min · Levant 2 h · Forts 3 h environ'],['Conseil','Partez tôt, prévoyez eau, chapeau et pique-nique']],
+  list:['<b>Plage Notre-Dame</b> : sable fin et eaux cristallines, élue parmi les plus belles plages d\'Europe. Comptez 1 h à pied du port, ou un trajet à vélo.','<b>Plage d\'Argent</b> : à environ 10 minutes à vélo du village, eau transparente et sable clair.','<b>Plage du Langoustier</b> : l\'étonnant sable noir, à l\'ouest de l\'île.','<b>Fort Sainte-Agathe</b> : le fort construit en 1531 sous François Ier domine le village, avec une exposition et un panorama sur toute l\'île.','<b>Le phare et le moulin du Bonheur</b> : belles randonnées jusqu\'à l\'esplanade du phare (1837).','<b>La Fondation Carmignac</b> : art contemporain dans un ancien mas entouré de vignes, à visiter pieds nus.','<b>Port-Cros</b> : île du Parc national, sentiers dans la forêt, snorkelling dans des eaux protégées.'],
+  kv:[['Traversée','Environ 1 h à 1 h 30 depuis Le Lavandou, en saison'],['Sur l\'île','Pas de voitures : louez un vélo dès l\'arrivée'],['Circuits vélo','Midi 45 min · Levant 2 h · Forts 3 h environ'],['Conseil','Partez tôt, prévoyez eau, chapeau et pique-nique']],
   links:[['Office de tourisme du Lavandou','https://www.ot-lelavandou.fr/destination/incontournables/porquerolles'],['Itinéraire',MAPQ('Porquerolles port')]]},
  breg:{t:'Fort de Brégançon',sub:'La résidence d\'été des présidents de la République',tags:['Histoire','Visite guidée'],
   img:[ph(WM('Fort de Brégançon (Bormes-les-Mimosas) (2).jpg'),'Fort de Brégançon'),ph(WM('Fort de Brégançon (Bormes-les-Mimosas) (3).jpg'),'Le fort sur son îlot'),ph(WM('Plage de Cabasson et fort de Brégançon (Bormes-les-Mimosas) (2).jpg'),'Plage de Cabasson et fort'),ph(WM('Fort de Brégançon 07.06.2007.JPG'),'Fort de Brégançon')],
   cr:'Photos : Gzen92, Wolf Meusel (Wikimedia Commons, CC BY-SA / domaine public).',
   hook:'À la pointe du hameau de Cabasson, ce fort perché à 35 m sur un îlot rocheux est devenu résidence officielle des présidents en 1968, sur proposition du général de Gaulle. Tous les chefs d\'État de la Ve République y ont séjourné.',
-  list:['<b>La visite guidée</b> : environ 2 h 30 à pied, avec les anecdotes des séjours présidentiels.','<b>L\'histoire</b> : château fort dès l\'époque mérovingienne, repaire de pirates, puis forteresse remaniée au fil des siècles.','<b>Le panorama</b> : vue sur les rades d\'Hyères et de Toulon.','<b>La plage de Cabasson</b>, juste en contrebas, pour prolonger la journée.'],
-  kv:[['Réservation','Obligatoire, pas de billetterie sur place'],['Groupes','20 personnes maximum, pièce d\'identité demandée'],['Tarifs','Environ 12 € adulte, 10 € enfant (à vérifier)'],['Ouverture','Périodes limitées, fermé en août']],
+  list:['<b>La visite guidée</b> : environ 2 h 30 à pied, avec les anecdotes des séjours présidentiels.','<b>L\'histoire</b> : château fort dès l\'époque mérovingienne, repaire de pirates, puis forteresse remaniée au fil des siècles.','<b>Le panorama</b> : vue sur les rades d\'Hyères et de Toulon.','<b>La plage de Cabasson</b>, juste en contrebas, pour prolonger la journée.'],
+  kv:[['Réservation','Obligatoire, pas de billetterie sur place'],['Groupes','20 personnes maximum, pièce d\'identité demandée'],['Tarifs','Environ 12 € adulte, 10 € enfant (à vérifier)'],['Ouverture','Périodes limitées, fermé en août']],
   links:[['Réserver la visite','https://boutique.bormeslesmimosas.com'],['Itinéraire',MAPQ('Fort de Brégançon Cabasson')]]},
  rayol:{t:'Domaine du Rayol',sub:'Le Jardin des Méditerranées, face à la mer',tags:['Jardin','Nature','En famille'],
   img:[ph(WM('Jardin des Canaries - Domaine du Rayol.jpg'),'Jardin des Canaries'),ph(WM('Jardin du Chili - Domaine du Rayol.jpg'),'Jardin du Chili'),ph(WM('Jardin d\'Amérique subtropicale - Domaine du Rayol.jpg'),'Jardin d\'Amérique subtropicale'),ph(WM('Jardin méditerranéen - Domaine du Rayol.jpg'),'Jardin méditerranéen')],
   cr:'Photos : Domaine du Rayol (Wikimedia Commons, CC BY-SA 4.0).',
   hook:'Un espace naturel protégé de 20 hectares, propriété du Conservatoire du littoral, dessiné par le paysagiste Gilles Clément : un voyage à travers les paysages méditerranéens du monde, du Chili à l\'Australie.',
-  list:['<b>10 paysages</b> à parcourir sur 5 km d\'allées : Canaries, Chili, Californie, Afrique du Sud, Australie, Asie, Amérique subtropicale…','<b>Les visites guidées</b> « découverte » et les visites thématiques, dont « la visite du jardinier ».','<b>Le sentier marin</b> et les activités pour les familles.','<b>Le Café des Jardiniers</b> : restaurant et salon de thé aux saveurs du monde.'],
-  kv:[['Durée conseillée','1 h 30 minimum'],['Ouverture','Tous les jours, toute l\'année'],['Parking','Deux parkings gratuits à proximité'],['À savoir','Poussette déconseillée, chiens non admis']],
+  list:['<b>10 paysages</b> à parcourir sur 5 km d\'allées : Canaries, Chili, Californie, Afrique du Sud, Australie, Asie, Amérique subtropicale…','<b>Les visites guidées</b> « découverte » et les visites thématiques, dont « la visite du jardinier ».','<b>Le sentier marin</b> et les activités pour les familles.','<b>Le Café des Jardiniers</b> : restaurant et salon de thé aux saveurs du monde.'],
+  kv:[['Durée conseillée','1 h 30 minimum'],['Ouverture','Tous les jours, toute l\'année'],['Parking','Deux parkings gratuits à proximité'],['À savoir','Poussette déconseillée, chiens non admis']],
   links:[['Site du domaine','https://www.domainedurayol.org'],['Itinéraire',MAPQ('Domaine du Rayol Rayol-Canadel-sur-Mer')]]},
  anglade:{t:'Domaine de l\'Anglade',sub:'Le seul vignoble du Lavandou, face à la mer',tags:['Vin','Dégustation'],
   img:[ph(OG('2022/05/anglade.jpeg'),'Domaine de l\'Anglade')],
@@ -522,7 +537,7 @@ const ACT={
   img:[ph(OG('2022/05/pexels-oleg-magni-2921615.jpg'),'Table en terrasse')],
   cr:'Photo : office de tourisme du Lavandou. Sélection de l\'office de tourisme, sans classement.',
   hook:'En terrasse, sur la plage, avec vue sur mer ou sur rue piétonne : voici une sélection d\'adresses référencées par l\'office de tourisme du Lavandou. Les établissements de plage ouvrent surtout d\'avril à octobre.',
-  rest:[['Les Canetons','plage','Restaurant avec plage privée'],['Sunsea Plage','plage','Restaurant de plage'],['Noca Plage','plage','Terrasse couverte'],['Plage du Layet · Chez Jo','plage','Restaurant de plage'],['Le Café de la Plage','plage','Au bord de l\'eau'],['Les Tamaris · Chez Raymond','village','Restaurant du Lavandou'],['Les Sables d\'Or','village','Restaurant du Lavandou'],['La Favouille','village','Menu à partir de 19 €'],['Café Cézanne','village','Restaurant du Lavandou'],['Le Chaton','village','Réservation en ligne possible'],['Es Aqui la Bodéga','monde','Tapas et paella'],['Sola · South Lavandou','monde','Ceviche, menu à partir de 26 €'],['La Tonnelle · Bormes','village','23 place Gambetta · 04 94 71 34 84'],['Le Provençal · Bormes','village','Boulevard du Front de Mer · 04 94 15 26 88'],['Café des Jardiniers · Rayol','village','Restaurant et salon de thé du domaine']],
+  rest:[['Les Canetons','plage','Restaurant avec plage privée'],['Sunsea Plage','plage','Restaurant de plage'],['Noca Plage','plage','Terrasse couverte'],['Plage du Layet · Chez Jo','plage','Restaurant de plage'],['Le Café de la Plage','plage','Au bord de l\'eau'],['Les Tamaris · Chez Raymond','village','Restaurant du Lavandou'],['Les Sables d\'Or','village','Restaurant du Lavandou'],['La Favouille','village','Menu à partir de 19 €'],['Café Cézanne','village','Restaurant du Lavandou'],['Le Chaton','village','Réservation en ligne possible'],['Es Aqui la Bodéga','monde','Tapas et paella'],['Sola · South Lavandou','monde','Ceviche, menu à partir de 26 €'],['La Tonnelle · Bormes','village','23 place Gambetta · 04 94 71 34 84'],['Le Provençal · Bormes','village','Boulevard du Front de Mer · 04 94 15 26 88'],['Café des Jardiniers · Rayol','village','Restaurant et salon de thé du domaine']],
   links:[['Tous les restaurants (office de tourisme)','https://www.ot-lelavandou.fr/mon-sejour/se-restaurer/tous-les-restaurants/']]}
 };
 $('#acts').innerHTML=Object.entries(ACT).map(([k,a])=>`<button class="card" data-act="${k}"><div class="photo"><img alt="${a.t}" loading="lazy" src="${a.img[0].u}" style="object-position:50% 45%" onerror="this.remove()"></div><div class="t"><h3>${a.t}</h3><p>${a.sub}</p><span class="more">Découvrir →</span></div></button>`).join('');
@@ -542,7 +557,7 @@ const tel=n=>'tel:+33'+n.replace(/\D/g,'').replace(/^0/,'');
 const NUMS=[['Urgences',[['Urgence européenne','112'],['SAMU','15'],['Police','17'],['Pompiers','18'],['Sauvetage en mer (CROSS)','196']],1],
  ['Santé',[['SOS Médecins','04 94 14 33 33'],['Pharmacies de garde','3237'],['Urgences dentaires du Var','118 418'],['Centre antipoison','04 91 75 25 25'],['SOS Vétérinaires','04 27 04 02 70']]],
  ['Sécurité',[['Gendarmerie du Var','04 94 46 73 00'],['Gendarmerie maritime','04 94 02 81 00'],['Protection civile du Var','04 94 91 08 83'],['Poste de secours, plage du Lavandou','07 84 50 31 18']]],
- ['Autres services',[['Urgences aéronautiques','191'],['Urgence sociale, sans-abri','115'],['Enfance maltraitée','119'],['Disparition d\'un enfant','116 000'],['Urgence par SMS (sourds et malentendants)','114'],['Canicule, info service','0800 866 866']]]];
+ ['Autres services',[['Urgences aéronautiques','191'],['Urgence sociale, sans-abri','115'],['Enfance maltraitée','119'],['Disparition d\'un enfant','116 000'],['Urgence par SMS (sourds et malentendants)','114'],['Canicule, info service','0800 866 866']]]];
 const RES={
  acces:{t:'Plan d\'accès',ic:'pin',d:'Venir et se garer facilement',tag:'Plan',html:()=>`
   ${gal([ph(OG('2023/02/Plan1_Saint-Clair.png',1200),'Plan de Saint-Clair'),ph(OG('2023/02/Plan2_Saint-Clair.png',1200),'Plan de la résidence')])}
@@ -550,7 +565,7 @@ const RES={
   <div class="way">
    <div><b>En voiture</b>Autoroutes A8, A57 ou A50, sorties Hyères, Le Muy ou Brignoles. Routes N7, N8, N97, N98.</div>
    <div><b>En train</b>Gare de Toulon ou gare de Hyères, puis taxi ou voiture de location. Horaires sur sncf.com et bus sur zou.maregionsud.fr.</div>
-   <div><b>En avion</b>Toulon-Hyères à 20 km. Nice Côte d'Azur et Marseille Provence à 120 km. Transfert en taxi, bus ou voiture de location.</div>
+   <div><b>En avion</b>Toulon-Hyères à 20 km. Nice Côte d'Azur et Marseille Provence à 120 km. Transfert en taxi, bus ou voiture de location.</div>
    <div><b>En bateau</b>Port international du Lavandou, 43°08'02"N 06°22'03"E, cartes SHOM 6616 et 7407.</div></div>
   <div class="cta"><button class="btn btn-gold" data-map>Voir sur la carte</button><a class="btn btn-line" target="_blank" rel="noopener" href="${BASE}2023/03/Lavandou_Map.pdf">Télécharger le plan (PDF)</a></div>`},
  forts:{t:'Temps forts',ic:'sea',d:'Actualités de la résidence et du Lavandou',tag:'Actualités',html:()=>`
@@ -564,7 +579,7 @@ const RES={
   <p>Merci de prendre connaissance des règles et conditions de location des logements Azur-Mare.</p>
   <h3 class="s">Pour le bien-être de tous</h3>
   <ol class="rules" style="padding:0">
-   <li>Respectez et faites respecter par les enfants le repos des voisins <b>de 22 h à 8 h</b>. Ne les laissez pas jouer dans les coursives (ballons, musique…) et faites attention aux chaussures bruyantes.</li>
+   <li>Respectez et faites respecter par les enfants le repos des voisins <b>de 22 h à 8 h</b>. Ne les laissez pas jouer dans les coursives (ballons, musique…) et faites attention aux chaussures bruyantes.</li>
    <li>Ne pas étendre de linge sur les balcons ni dans les parties communes : un étendoir est prévu dans le jardin. Bateaux, planches à voile et accessoires nautiques volumineux se rangent en bas du bâtiment.</li>
    <li>Une place de parking par véhicule est prévue. Ces places ne sont toutefois pas personnelles.</li>
    <li>Les sacs poubelles sont déposés par le locataire au bord de la route nationale, dans le container prévu à côté de la petite chapelle.</li>
@@ -578,10 +593,10 @@ const RES={
    <li><b>Si vous avez choisi l'option ménage</b> : l'appartement est simplement rendu balayé et rangé, dessus de lits et alèses pliés.</li></ol>
   <p>Dans l'intérêt de chacun et pour le bien-être de tous, nous comptons sur votre compréhension. Merci d'avance. <i>La direction d'Azur-Mare</i></p>
   <div class="cta"><button class="btn btn-gold" onclick="window.print()">Imprimer</button><a class="btn btn-line" target="_blank" rel="noopener" href="${BASE}2023/03/Reglement_Azur-Mare.jpg">Version d'origine</a></div>`},
- inv:{t:'Inventaire',ic:'sofa',d:'Inventaire du mobilier et de la cuisine',tag:'Téléchargement',html:()=>`<p>Téléchargez l'inventaire de votre appartement et vérifiez-le à votre arrivée : vous avez 48 h pour signaler tout manque.</p>${dl('Inventaire meublé','PDF',BASE+'2023/03/Inventaire_Azur-Mare.pdf','sofa')}${dl('Inventaire de l\'appartement et de la cuisine','PDF · 2024',BASE+'2024/07/EDL-Azur-mare.xlsx-cuisine2024.pdf')}`},
+ inv:{t:'Inventaire',ic:'sofa',d:'Inventaire du mobilier et de la cuisine',tag:'Téléchargement',html:()=>`<p>Téléchargez l'inventaire de votre appartement et vérifiez-le à votre arrivée : vous avez 48 h pour signaler tout manque.</p>${dl('Inventaire meublé','PDF',BASE+'2023/03/Inventaire_Azur-Mare.pdf','sofa')}${dl('Inventaire de l\'appartement et de la cuisine','PDF · 2024',BASE+'2024/07/EDL-Azur-mare.xlsx-cuisine2024.pdf')}`},
  mode:{t:'Mode d\'emploi',ic:'book',d:'Lessive, four et astuces pratiques',tag:'Pratique',html:()=>`
   <h3 class="s">Gérer vos lessives</h3>
-  <ul class="bul"><li>Demandez l'accès aux machines à laver au bureau : <b>mercredi matin de 8 h à 12 h</b> et samedi de 14 h à 18 h (sous réserve de disponibilité).</li><li><b>3 € par machine</b>. Votre linge doit être mis en sac avec le numéro de votre appartement.</li><li>Un étendoir est à votre disposition dans l'appartement.</li><li>Sur demande, nous pouvons vous fournir un fer à repasser.</li></ul>
+  <ul class="bul"><li>Demandez l'accès aux machines à laver au bureau : <b>mercredi matin de 8 h à 12 h</b> et samedi de 14 h à 18 h (sous réserve de disponibilité).</li><li><b>3 € par machine</b>. Votre linge doit être mis en sac avec le numéro de votre appartement.</li><li>Un étendoir est à votre disposition dans l'appartement.</li><li>Sur demande, nous pouvons vous fournir un fer à repasser.</li></ul>
   <h3 class="s">Votre four combiné</h3>${dl('Manuel d\'utilisation du four combiné','PDF',BASE+'2023/03/Manuel_four-combine.pdf','book')}`},
  idees:{t:'Idées vacances',ic:'pin',d:'Randonnées, activités nautiques, plages',tag:'Inspirations',html:()=>`
   ${gal([ph(OG('2023/03/Promenade_Lavandou.jpg'),'Promenade du Lavandou'),ph(OG('2022/05/IMG_3372.jpg'),'Plage'),ph(OG('2022/05/IMG_3099.jpeg'),'Bormes-les-Mimosas')])}
@@ -605,7 +620,7 @@ $('#eng').onsubmit=e=>{e.preventDefault();const a=new Date($('#d1').value),b=new
  for(let i=0;i<n;i++){const d=new Date(a);d.setDate(d.getDate()+i);const p=per(d);if(p<0){closed=true;continue}if(p===1||p===2)peak=true;tot+=(n<7&&(p===0||p===3||p===4))?r.d:r.w[p]/7}
  let msg='';if(closed)msg='La résidence est ouverte du 25 avril au 24 octobre. ';else{if(n<4)msg+='Minimum 4 nuits. ';if(peak&&(n%7!==0||a.getDay()!==6))msg+='Du 13 juin au 22 août, les locations se font du samedi au samedi. '}
  tot=Math.round(tot)+20;q.className='quote on';
- q.innerHTML=!msg?`<div><div class="tot">${eur(tot)}</div><small>${n} nuit${n>1?'s':''} en ${k}, frais de dossier de 20 € inclus. Taxe de séjour en plus. Estimation sur les tarifs 2026, à confirmer pour 2027.</small></div><a class="btn btn-deep" href="#contact" id="go">Demander ce séjour</a>`:`<div><small style="color:#b4561b;font-weight:700">${msg}</small></div><a class="btn btn-line" href="#contact">Nous contacter</a>`;
+ q.innerHTML=!msg?`<div><div class="tot">${eur(tot)}</div><small>${n} nuit${n>1?'s':''} en ${k}, frais de dossier de 20 € inclus. Taxe de séjour en plus. Estimation sur les tarifs 2026, à confirmer pour 2027.</small></div><a class="btn btn-deep" href="#contact" id="go">Demander ce séjour</a>`:`<div><small style="color:#b4561b;font-weight:700">${msg}</small></div><a class="btn btn-line" href="#contact">Nous contacter</a>`;
  const go=$('#go');if(go)go.onclick=()=>{$('#cm').value=`Bonjour, je souhaite réserver un ${k} du ${a.toLocaleDateString('fr-FR')} au ${b.toLocaleDateString('fr-FR')} pour ${$('#px').value} personne(s). Estimation : ${eur(tot)}.`}};
 $('#cf').onsubmit=e=>{e.preventDefault();const s=encodeURIComponent('Demande de séjour - '+$('#cn').value),b=encodeURIComponent($('#cm').value+'\n\n'+$('#cn').value+'\n'+$('#cp').value+'\n'+$('#ce').value);$('#cs').textContent='Votre messagerie va s\'ouvrir. Sinon, écrivez à azurmare@groupepbi.immo.';location.href=`mailto:azurmare@groupepbi.immo?subject=${s}&body=${b}`};
 const IDX=[['accueil','Accueil','plage chemin privé parking pétanque jardin clés en main sécurité confiance expertise'],['appartements','Appartements','T1 T2 T3 façade climatisation wifi cuisine lit capacité'],['activites','Activités','Bormes-les-Mimosas Îles d\'Or Porquerolles Port-Cros Brégançon Rayol Anglade restaurants vin'],['localisation','Localisation','Saint-Clair Maures plage histoire hameaux plan carte accès'],['tarifs','Tarifs','prix semaine 4 nuits taxe de séjour arrhes dépôt de garantie animaux réserver'],['contact','Contact','téléphone e-mail formulaire adresse horaires facebook'],['residents','Espace résidents','règlement inventaire état descriptif plan d\'accès numéros utiles urgence bureau mode d\'emploi lessive four idées vacances temps forts']];
