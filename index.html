@@ -195,6 +195,46 @@ footer a{display:block;text-decoration:none;padding:3px 0;opacity:.85}footer a:h
  .hero{min-height:86vh;padding:110px 0 120px}.hero .photo img{object-position:88% 60%}.pagehead .photo img{object-position:88% 60%}.hero h1{font-size:2.5rem}.hero p.lead{font-size:1rem}.hero .btn-line{display:none}}
 @media(max-height:520px) and (orientation:landscape){.hero{min-height:auto;padding:96px 0 110px}.hero .btn-line{display:inline-flex}.hero h1{font-size:2.3rem}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+.hero .photo img{animation:kb 22s ease-out both}
+@keyframes kb{from{transform:scale(1.1)}to{transform:scale(1)}}
+.rv{opacity:0;translate:0 22px;transition:opacity .7s ease,translate .7s cubic-bezier(.2,.8,.2,1),transform .25s,box-shadow .25s}
+.rv.in{opacity:1;translate:none}
+.zm{cursor:zoom-in}.tile.zm .photo img,.media.zm img{transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.tile.zm:hover .photo img,.media.zm:hover img{transform:scale(1.07)}
+.tile.zm::before{content:"";position:absolute;top:12px;right:12px;z-index:3;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.88) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2317303f' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7'/%3E%3C/svg%3E") center/16px no-repeat;opacity:0;transition:opacity .3s}
+.tile.zm:hover::before{opacity:1}
+.lb img{will-change:transform,opacity}
+.notice{display:flex;gap:12px;align-items:center;background:var(--azur-soft);border-radius:14px;padding:12px 16px;font-size:.94rem;margin-bottom:14px}
+.notice .ic{color:var(--azur)}.notice div{flex:1}
+.notice .cta{flex:none}.notice .btn{padding:.55rem 1.1rem;font-size:.85rem}
+@media(max-width:700px){.notice{flex-wrap:wrap}.notice .cta{width:100%}.notice .btn{flex:1}}
+.rtiles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}
+.rt{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;text-align:left;cursor:pointer;font:inherit;color:inherit;display:grid;gap:8px;align-content:start;transition:transform .25s,box-shadow .25s,border-color .25s}
+.rt:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--gold)}
+.rt .ic{width:50px;height:50px;padding:12px;border-radius:15px;background:var(--azur-soft);color:var(--azur);margin-bottom:4px}
+.rt b{font-family:var(--display);font-size:1.12rem;line-height:1.2}.rt span{color:var(--muted);font-size:.88rem}
+.rt em{font-style:normal;font-size:.7rem;font-weight:700;color:var(--gold-t);letter-spacing:.1em;text-transform:uppercase}
+@media(max-width:1000px){.rtiles{grid-template-columns:1fr 1fr}}@media(max-width:420px){.rtiles{grid-template-columns:1fr}.rt{grid-template-columns:auto 1fr;column-gap:14px}.rt .ic{grid-row:span 3}}
+.dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;align-items:center;background:var(--soft);border-radius:16px;padding:14px}
+.dl .ic{width:46px;height:46px;padding:11px;border-radius:14px;background:var(--card);color:var(--gold-t)}
+.dl b{display:block;line-height:1.25}.dl small{color:var(--muted)}
+.dl .acts{grid-column:1/-1;display:flex;gap:8px;flex-wrap:wrap}.dl .btn{padding:.55rem 1.1rem;font-size:.85rem}
+.pv{grid-column:1/-1}.pv iframe{width:100%;height:460px;border:0;border-radius:12px;background:#fff;margin-top:6px}
+.rules{display:grid;gap:10px;counter-reset:r}
+.rules li{list-style:none;position:relative;padding:12px 14px 12px 52px;background:var(--soft);border-radius:14px}
+.rules li::before{counter-increment:r;content:counter(r);position:absolute;left:12px;top:12px;width:28px;height:28px;border-radius:50%;background:var(--gold);color:var(--on-gold);font-weight:800;font-size:.85rem;display:grid;place-items:center}
+.rules h3{margin:8px 0 2px;font-size:1.05rem}
+.numg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.num{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--soft);border-radius:12px;padding:10px 12px;text-decoration:none}
+.num span{font-size:.86rem;line-height:1.25}.num b{color:var(--azur);white-space:nowrap}
+.num.urg{background:#b4561b;color:#fff}.num.urg b{color:#fff}
+@media(max-width:520px){.numg{grid-template-columns:1fr}}
+.way{display:grid;gap:10px}.way div{background:var(--soft);border-radius:14px;padding:12px 14px}.way b{display:block;color:var(--azur);margin-bottom:2px}.way small{color:var(--muted)}
+.chips{display:flex;gap:6px;flex-wrap:wrap}.chips span{padding:.3rem .8rem;border-radius:999px;background:var(--soft);font-size:.85rem;font-weight:600}
+.pbody h3.s{font-size:1.05rem;margin:2px 0 -6px}
+@media print{body *{visibility:hidden}#pa,#pa *{visibility:visible}#pa{position:absolute;inset:0;width:100%;transform:none;box-shadow:none;overflow:visible;background:#fff;color:#000}#pa .ico,#pa .cta,#pa .acts{display:none}}
+@media (prefers-reduced-motion:reduce){.hero .photo img{animation:none}.rv{opacity:1;translate:none}}
 </style>
 </head>
 <body>
@@ -264,21 +304,21 @@ footer a{display:block;text-decoration:none;padding:3px 0;opacity:.85}footer a:h
     <div class="split"><div><span class="eyebrow">La résidence</span><h2>Les pieds dans le sable en quelques pas</h2>
       <p>Un chemin privé sablonneux relie le jardin de la résidence à la plage de Saint-Clair. Seul, en couple, en famille ou entre amis, vous profitez d'appartements tout confort, d'un jardin privatif et d'abris ombragés pour la voiture.</p>
       <div style="margin-top:20px"><a class="btn btn-deep" href="#appartements">Voir les appartements</a></div></div>
-      <div class="photo media"><img alt="Chemin privé vers la plage" loading="lazy" src="https://i0.wp.com/azurmareresidence.com/wp-content/uploads/2022/05/IMG_0569-rotated.jpeg?w=1000&ssl=1" onerror="this.remove()"></div></div>
+      <div class="photo media zm"><img alt="Chemin privé vers la plage" loading="lazy" src="https://i0.wp.com/azurmareresidence.com/wp-content/uploads/2022/05/IMG_0569-rotated.jpeg?w=1000&ssl=1" onerror="this.remove()"></div></div>
   </div></section>
 
   <section style="padding-top:0"><div class="wrap"><span class="eyebrow">Temps forts</span><h2 style="margin:6px 0 22px">Tout est à portée de main</h2>
     <div class="strip">
-      <div class="tile"><div class="photo"><img alt="Parking ombragé" loading="lazy" src="https://i0.wp.com/azurmareresidence.com/wp-content/uploads/2022/05/IMG_0544-rotated.jpeg?w=700&ssl=1" onerror="this.remove()"></div><div><b>Parking</b><span>Abris ombragés dans le jardin</span></div></div>
-      <div class="tile"><div class="photo"><img alt="Terrain de pétanque" loading="lazy" src="https://i0.wp.com/azurmareresidence.com/wp-content/uploads/2022/05/PETANQUE-3-rotated.jpeg?w=700&ssl=1" onerror="this.remove()"></div><div><b>Pétanque</b><span>À 100 m, centre de Saint-Clair</span></div></div>
-      <div class="tile"><div class="photo"><img alt="Chapelle de Saint-Clair" loading="lazy" src="https://i0.wp.com/azurmareresidence.com/wp-content/uploads/2022/05/IMG_1213-rotated.jpeg?w=700&ssl=1" onerror="this.remove()"></div><div><b>Centre-ville</b><span>20 min à pied, 6 min en voiture</span></div></div>
-      <div class="tile"><div class="photo"><img alt="Chemin vers la plage" loading="lazy" src="https://i0.wp.com/azurmareresidence.com/wp-content/uploads/2022/05/IMG_0569-rotated.jpeg?w=700&ssl=1" onerror="this.remove()"></div><div><b>Plage</b><span>Chemin privé depuis le jardin</span></div></div>
+      <div class="tile zm"><div class="photo"><img alt="Parking ombragé" loading="lazy" src="https://i0.wp.com/azurmareresidence.com/wp-content/uploads/2022/05/IMG_0544-rotated.jpeg?w=700&ssl=1" onerror="this.remove()"></div><div><b>Parking</b><span>Abris ombragés dans le jardin</span></div></div>
+      <div class="tile zm"><div class="photo"><img alt="Terrain de pétanque" loading="lazy" src="https://i0.wp.com/azurmareresidence.com/wp-content/uploads/2022/05/PETANQUE-3-rotated.jpeg?w=700&ssl=1" onerror="this.remove()"></div><div><b>Pétanque</b><span>À 100 m, centre de Saint-Clair</span></div></div>
+      <div class="tile zm"><div class="photo"><img alt="Chapelle de Saint-Clair" loading="lazy" src="https://i0.wp.com/azurmareresidence.com/wp-content/uploads/2022/05/IMG_1213-rotated.jpeg?w=700&ssl=1" onerror="this.remove()"></div><div><b>Centre-ville</b><span>20 min à pied, 6 min en voiture</span></div></div>
+      <div class="tile zm"><div class="photo"><img alt="Chemin vers la plage" loading="lazy" src="https://i0.wp.com/azurmareresidence.com/wp-content/uploads/2022/05/IMG_0569-rotated.jpeg?w=700&ssl=1" onerror="this.remove()"></div><div><b>Plage</b><span>Chemin privé depuis le jardin</span></div></div>
     </div></div></section>
 
   <section class="band"><div class="wrap split"><div><span class="eyebrow">Offre clés en main</span><h2>Louez l'esprit tranquille</h2>
     <p>La résidence s'occupe de tout, de la réservation à votre départ.</p>
     <div class="trio"><div>Sécurité</div><div>Confiance</div><div>Expertise</div></div></div>
-    <div class="photo media" style="aspect-ratio:4/3"><img alt="Clés de la résidence" loading="lazy" src="https://i0.wp.com/azurmareresidence.com/wp-content/uploads/2023/03/Clef_Azur-Mare.jpeg?w=1000&ssl=1" onerror="this.remove()"></div></div></section>
+    <div class="photo media zm" style="aspect-ratio:4/3"><img alt="Clés de la résidence" loading="lazy" src="https://i0.wp.com/azurmareresidence.com/wp-content/uploads/2023/03/Clef_Azur-Mare.jpeg?w=1000&ssl=1" onerror="this.remove()"></div></div></section>
 
   <section><div class="wrap"><div class="cards">
     <a class="card" href="#appartements"><div class="photo"><img alt="Vue sur Saint-Clair" loading="lazy" src="https://i0.wp.com/azurmareresidence.com/wp-content/uploads/2023/03/Vue_Saint-Clair.jpg?w=800&ssl=1" onerror="this.remove()" style="object-position:50% 40%"></div><div class="t"><h3>Appartements</h3><p>Du T1 au T3, de 32 à 64 m², climatisés et équipés.</p><span class="more">En savoir plus →</span></div></a>
@@ -364,15 +404,14 @@ footer a{display:block;text-decoration:none;padding:3px 0;opacity:.85}footer a:h
 </div>
 
 <div class="view" id="v-residents">
-  <div class="pagehead" style="min-height:210px;padding-bottom:26px"><div class="photo"><img alt="" src="https://i0.wp.com/azurmareresidence.com/wp-content/uploads/2022/05/panoramic-g5d8cb2cbf_1920.jpg?w=1800&ssl=1" onerror="this.remove()"></div><div class="wrap"><span class="eyebrow">Espace résidents</span><h1>Votre séjour, pas à pas</h1></div></div>
-  <section style="padding-top:34px"><div class="wrap">
+  <div class="pagehead" style="min-height:190px;padding-bottom:24px"><div class="photo"><img alt="" src="https://i0.wp.com/azurmareresidence.com/wp-content/uploads/2022/05/panoramic-g5d8cb2cbf_1920.jpg?w=1800&ssl=1" onerror="this.remove()"></div><div class="wrap"><span class="eyebrow">Espace résidents</span><h1>Votre séjour, pas à pas</h1><p>Tout ce qu'il faut savoir pour profiter de votre appartement.</p></div></div>
+  <section style="padding-top:28px"><div class="wrap">
+    <div class="notice"><svg class="ic"><use href="#i-check"/></svg><div><b>Bienvenue !</b> À votre arrivée, vous avez 48 h pour signaler tout désordre ou problème et vérifier l'inventaire de l'appartement.</div><div class="cta"><a class="btn btn-gold" href="tel:+33620341028">Laisser un message</a><a class="btn btn-line" href="mailto:azurmare@groupepbi.immo">Envoyer un mail</a></div></div>
     <div class="rgrid">
-      <div class="rcard"><svg class="ic"><use href="#i-check"/></svg><div><b>À l'arrivée</b><span>48 h pour signaler un désordre ou un problème et vérifier l'inventaire.</span></div></div>
       <div class="rcard"><svg class="ic"><use href="#i-clock"/></svg><div><b>Bureau d'accueil</b><span>De mai à octobre : mercredi matin, samedi 8 h-12 h et 14 h-18 h.</span></div></div>
-      <div class="rcard"><svg class="ic"><use href="#i-alert"/></svg><div><b>Urgence</b><span>06 70 32 74 73</span></div></div></div>
-    <h2 style="margin:36px 0 14px;font-size:1.5rem">Documents utiles</h2>
-    <div class="docs" id="docs"></div>
-    <div class="sos" style="margin-top:22px"><div><b>Un problème dans l'appartement ?</b><span>Laissez-nous un message ou appelez le numéro d'urgence.</span></div><div class="cta"><a class="btn btn-gold" href="#contact">Laisser un message</a><a class="btn btn-line" style="color:#fff" href="tel:+33670327473">06 70 32 74 73</a></div></div>
+      <div class="rcard"><svg class="ic"><use href="#i-alert"/></svg><div><b>Urgence ou renseignement</b><span><a href="tel:+33670327473" style="font-weight:700;color:var(--azur)">06 70 32 74 73</a></span></div></div>
+      <div class="rcard"><svg class="ic"><use href="#i-phone"/></svg><div><b>Laisser un message</b><span><a href="tel:+33620341028" style="font-weight:700;color:var(--azur)">06 20 34 10 28</a></span></div></div></div>
+    <div class="rtiles" id="rtiles"></div>
   </div></section>
 </div>
 </main>
@@ -412,13 +451,21 @@ document.addEventListener('click',e=>{
  if(e.target.closest('[data-close]'))closeAll();
  if(e.target.closest('[data-map]')){$('#mapf').src='https://maps.google.com/maps?q=Chemin%20des%20naiades%2C%20le%20lavandou&t=m&z=16&output=embed&iwloc=near';$('#mapm').classList.add('on')}
  const th=e.target.closest('.gt button');if(th){const g=th.closest('.gl'),im=th.querySelector('img');g.querySelector('.gm img').src=im.dataset.big;g.querySelectorAll('.gt button').forEach(b=>b.classList.toggle('on',b===th))}
- const gm=e.target.closest('.gm');if(gm){$('#lb img').src=gm.querySelector('img').src;$('#lb').classList.add('on')}
- if(e.target.closest('#lb'))$('#lb').classList.remove('on');
+ const zo=e.target.closest('.gm,.tile.zm,.media.zm');if(zo){const im=zo.querySelector('img');if(im)openLB(im.currentSrc||im.src,zo)}
+ if(e.target.closest('#lb'))closeLB();
+ const rs=e.target.closest('[data-res]');if(rs)openRes(rs.dataset.res);
+ const pv=e.target.closest('[data-pv]');if(pv){const box=pv.closest('.dl').querySelector('.pv');box.innerHTML=box.firstChild?'':`<iframe title="Aperçu du document" loading="lazy" src="https://docs.google.com/viewer?embedded=true&url=${encodeURIComponent(pv.dataset.pv)}"></iframe>`;pv.textContent=box.firstChild?'Masquer':'Aperçu'}
  if(e.target===$('#mapm')||e.target.closest('#mapx'))$('#mapm').classList.remove('on');
  const ct=e.target.closest('[data-act]');if(ct)openAct(ct.dataset.act);
  const fl=e.target.closest('[data-f]');if(fl){$$('[data-f]').forEach(b=>b.classList.toggle('on',b===fl));$$('.r').forEach(r=>r.style.display=(fl.dataset.f==='all'||r.dataset.t===fl.dataset.f)?'':'none')}
 });
-addEventListener('keydown',e=>{if(e.key==='Escape')closeAll()});
+addEventListener('keydown',e=>{if(e.key==='Escape'){closeLB();closeAll()}});
+function openLB(src,from){const lb=$('#lb'),im=lb.querySelector('img');src=src.replace(/w=\d+/,'w=1600');im.style.opacity=0;im.src=src;
+ im.onload=()=>{lb.classList.add('on');lb.animate([{opacity:0},{opacity:1}],{duration:320,fill:'both'});const r=im.getBoundingClientRect();im.style.opacity=1;
+  if(from&&r.width){const f=from.getBoundingClientRect(),dx=f.left+f.width/2-(r.left+r.width/2),dy=f.top+f.height/2-(r.top+r.height/2),sc=Math.max(.2,Math.min(f.width/r.width,1));
+   im.animate([{transform:`translate(${dx}px,${dy}px) scale(${sc})`,opacity:.2,filter:'blur(6px)'},{transform:'none',opacity:1,filter:'blur(0)'}],{duration:520,easing:'cubic-bezier(.2,.8,.2,1)'})}
+  else im.animate([{transform:'scale(.92)',opacity:0},{transform:'none',opacity:1}],{duration:380,easing:'ease-out'})}}
+function closeLB(){const lb=$('#lb');if(!lb.classList.contains('on'))return;const a=lb.animate([{opacity:1},{opacity:0}],{duration:220});a.onfinish=()=>lb.classList.remove('on')}
 function gal(list,cls=''){return `<div class="gl ${cls}"><div class="gm photo"><img alt="${list[0].a}" src="${list[0].u}" onerror="this.remove()"></div>`+(list.length>1?`<div class="gt">${list.map((p,i)=>`<button class="${i?'':'on'}" aria-label="${p.a}"><img alt="" loading="lazy" src="${p.u}" data-big="${p.u}" onerror="this.parentNode.remove()"></button>`).join('')}</div>`:'')+`</div>`}
 const ph=(u,a)=>({u,a});
 const N=n=>OG('2025/09/image'+String(n).padStart(5,'0')+'.jpeg',1000);
@@ -489,8 +536,63 @@ function openAct(k){const a=ACT[k];
  <div class="cta">${a.links.map((l,i)=>`<a class="btn ${i?'btn-line':'btn-gold'}" target="_blank" rel="noopener" href="${l[1]}">${l[0]}</a>`).join('')}</div>
  <p class="credit">${a.cr}</p></div>`;
  $('#pa').scrollTop=0;openP('#pa')}
-const DC=[['doc','État des lieux','Inventaire à vérifier à l\'arrivée'],['home','État descriptif','Description du logement'],['sofa','Inventaire du mobilier','Équipements de l\'appartement'],['rules','Règlement intérieur','Règles de vie de la résidence'],['book','Mode d\'emploi','Utiliser votre logement'],['pin','Bons plans','Adresses autour de la résidence'],['alert','Numéros utiles','Urgences et contacts'],['go','Plan d\'accès','Rejoindre la résidence']];
-$('#docs').innerHTML=DC.map(d=>`<a class="doc" target="_blank" rel="noopener" href="https://azurmareresidence.com/espace-residents-location/">${IC(d[0])}<div><b>${d[1]}</b><span>${d[2]}</span></div>${IC('go').replace('class="ic"','class="ic go"')}</a>`).join('');
+const BASE='https://azurmareresidence.com/wp-content/uploads/';
+const dl=(t,sub,url,icon='doc')=>`<div class="dl">${IC(icon)}<div><b>${t}</b><small>${sub}</small></div><div class="acts"><a class="btn btn-gold" href="${url}" target="_blank" rel="noopener" download>Télécharger</a><button class="btn btn-line" data-pv="${url}">Aperçu</button></div><div class="pv"></div></div>`;
+const tel=n=>'tel:+33'+n.replace(/\D/g,'').replace(/^0/,'');
+const NUMS=[['Urgences',[['Urgence européenne','112'],['SAMU','15'],['Police','17'],['Pompiers','18'],['Sauvetage en mer (CROSS)','196']],1],
+ ['Santé',[['SOS Médecins','04 94 14 33 33'],['Pharmacies de garde','3237'],['Urgences dentaires du Var','118 418'],['Centre antipoison','04 91 75 25 25'],['SOS Vétérinaires','04 27 04 02 70']]],
+ ['Sécurité',[['Gendarmerie du Var','04 94 46 73 00'],['Gendarmerie maritime','04 94 02 81 00'],['Protection civile du Var','04 94 91 08 83'],['Poste de secours, plage du Lavandou','07 84 50 31 18']]],
+ ['Autres services',[['Urgences aéronautiques','191'],['Urgence sociale, sans-abri','115'],['Enfance maltraitée','119'],['Disparition d\'un enfant','116 000'],['Urgence par SMS (sourds et malentendants)','114'],['Canicule, info service','0800 866 866']]]];
+const RES={
+ acces:{t:'Plan d\'accès',ic:'pin',d:'Venir et se garer facilement',tag:'Plan',html:()=>`
+  ${gal([ph(OG('2023/02/Plan1_Saint-Clair.png',1200),'Plan de Saint-Clair'),ph(OG('2023/02/Plan2_Saint-Clair.png',1200),'Plan de la résidence')])}
+  <p>Depuis le centre-ville du Lavandou, la résidence est à <b>20 minutes à pied</b> ou <b>6 minutes en voiture</b>. Sur l'avenue André Gide qui mène à la chapelle Saint-Clair, les appartements sont sur votre droite, bordés par le chemin des Naïades.</p>
+  <div class="way">
+   <div><b>En voiture</b>Autoroutes A8, A57 ou A50, sorties Hyères, Le Muy ou Brignoles. Routes N7, N8, N97, N98.</div>
+   <div><b>En train</b>Gare de Toulon ou gare de Hyères, puis taxi ou voiture de location. Horaires sur sncf.com et bus sur zou.maregionsud.fr.</div>
+   <div><b>En avion</b>Toulon-Hyères à 20 km. Nice Côte d'Azur et Marseille Provence à 120 km. Transfert en taxi, bus ou voiture de location.</div>
+   <div><b>En bateau</b>Port international du Lavandou, 43°08'02"N 06°22'03"E, cartes SHOM 6616 et 7407.</div></div>
+  <div class="cta"><button class="btn btn-gold" data-map>Voir sur la carte</button><a class="btn btn-line" target="_blank" rel="noopener" href="${BASE}2023/03/Lavandou_Map.pdf">Télécharger le plan (PDF)</a></div>`},
+ forts:{t:'Temps forts',ic:'sea',d:'Actualités de la résidence et du Lavandou',tag:'Actualités',html:()=>`
+  ${gal([ph(OG('2023/03/Promenade_Lavandou.jpg'),'Promenade du Lavandou'),ph(OG('2023/02/Architecture_Lavandou.jpg'),'Architecture du Lavandou'),ph(OG('2023/03/Vue_Saint-Clair.jpg'),'Vue sur Saint-Clair')])}
+  <p>Entre littoral méditerranéen et massifs montagneux, Azur-Mare vous donne l'opportunité de vivre des moments uniques.</p>
+  <ul class="bul"><li><b>Des appartements rénovés</b> : l'agence rénove et améliore régulièrement ses appartements pour votre confort.</li><li><b>De nouveaux horizons</b> : située entre terre et mer, la résidence vous assure des vacances au soleil aussi uniques qu'agréables.</li><li><b>Des événements</b> sportifs, traditionnels ou culturels rythment la vie de la ville du Lavandou.</li></ul>
+  <h3 class="s">Les plages à visiter</h3><div class="chips"><span>Plage du Lavandou</span><span>Plage de Saint-Clair</span><span>Plage de l'Anglade</span><span>Plage d'Aiguebelle</span><span>Plage de la Fossette</span></div>
+  <p class="credit">Source : office de tourisme du Lavandou.</p>`},
+ descr:{t:'État descriptif',ic:'home',d:'Le descriptif de votre appartement',tag:'Téléchargement',html:()=>`<p>Téléchargez l'état descriptif de votre appartement pour vos vacances.</p>${dl('État descriptif appartement T1','PDF · 2023',BASE+'2023/03/ETAT-DESCRIPTIF-T1-2023.pdf')}${dl('État descriptif appartement T2','PDF · 2023',BASE+'2023/03/ETAT-DESCRIPTIF-T2-2023.pdf')}`},
+ regl:{t:'Règlement intérieur',ic:'rules',d:'Les règles de vie de la résidence',tag:'À lire',html:()=>`
+  <p>Merci de prendre connaissance des règles et conditions de location des logements Azur-Mare.</p>
+  <h3 class="s">Pour le bien-être de tous</h3>
+  <ol class="rules" style="padding:0">
+   <li>Respectez et faites respecter par les enfants le repos des voisins <b>de 22 h à 8 h</b>. Ne les laissez pas jouer dans les coursives (ballons, musique…) et faites attention aux chaussures bruyantes.</li>
+   <li>Ne pas étendre de linge sur les balcons ni dans les parties communes : un étendoir est prévu dans le jardin. Bateaux, planches à voile et accessoires nautiques volumineux se rangent en bas du bâtiment.</li>
+   <li>Une place de parking par véhicule est prévue. Ces places ne sont toutefois pas personnelles.</li>
+   <li>Les sacs poubelles sont déposés par le locataire au bord de la route nationale, dans le container prévu à côté de la petite chapelle.</li>
+   <li>Les couvre-lits et couvertures restent sur les lits : ne pas les utiliser pour s'asseoir à la plage ou pique-niquer.</li>
+   <li>Toute casse ou détérioration doit être signalée immédiatement. Il est interdit de jeter dans les sanitaires des objets pouvant obstruer les canalisations.</li>
+   <li>Les chiens et chats sont tolérés s'ils sont propres et non bruyants : ni sur les lits, ni griffant les portes, ni salissant les parties communes.</li></ol>
+  <h3 class="s">Le jour du départ</h3>
+  <ol class="rules" style="padding:0">
+   <li>L'appartement est rendu propre : sols lavés, dessus de lits pliés sur les couchages, alèses déposées dans la salle d'eau, sanitaires propres, rideau de douche compris.</li>
+   <li>Cuisine : vaisselle et casseroles remises en bon état, plaque de cuisson et évier propres. Le réfrigérateur est nettoyé et dégivré.</li>
+   <li><b>Si vous avez choisi l'option ménage</b> : l'appartement est simplement rendu balayé et rangé, dessus de lits et alèses pliés.</li></ol>
+  <p>Dans l'intérêt de chacun et pour le bien-être de tous, nous comptons sur votre compréhension. Merci d'avance. <i>La direction d'Azur-Mare</i></p>
+  <div class="cta"><button class="btn btn-gold" onclick="window.print()">Imprimer</button><a class="btn btn-line" target="_blank" rel="noopener" href="${BASE}2023/03/Reglement_Azur-Mare.jpg">Version d'origine</a></div>`},
+ inv:{t:'Inventaire',ic:'sofa',d:'Inventaire du mobilier et de la cuisine',tag:'Téléchargement',html:()=>`<p>Téléchargez l'inventaire de votre appartement et vérifiez-le à votre arrivée : vous avez 48 h pour signaler tout manque.</p>${dl('Inventaire meublé','PDF',BASE+'2023/03/Inventaire_Azur-Mare.pdf','sofa')}${dl('Inventaire de l\'appartement et de la cuisine','PDF · 2024',BASE+'2024/07/EDL-Azur-mare.xlsx-cuisine2024.pdf')}`},
+ mode:{t:'Mode d\'emploi',ic:'book',d:'Lessive, four et astuces pratiques',tag:'Pratique',html:()=>`
+  <h3 class="s">Gérer vos lessives</h3>
+  <ul class="bul"><li>Demandez l'accès aux machines à laver au bureau : <b>mercredi matin de 8 h à 12 h</b> et samedi de 14 h à 18 h (sous réserve de disponibilité).</li><li><b>3 € par machine</b>. Votre linge doit être mis en sac avec le numéro de votre appartement.</li><li>Un étendoir est à votre disposition dans l'appartement.</li><li>Sur demande, nous pouvons vous fournir un fer à repasser.</li></ul>
+  <h3 class="s">Votre four combiné</h3>${dl('Manuel d\'utilisation du four combiné','PDF',BASE+'2023/03/Manuel_four-combine.pdf','book')}`},
+ idees:{t:'Idées vacances',ic:'pin',d:'Randonnées, activités nautiques, plages',tag:'Inspirations',html:()=>`
+  ${gal([ph(OG('2023/03/Promenade_Lavandou.jpg'),'Promenade du Lavandou'),ph(OG('2022/05/IMG_3372.jpg'),'Plage'),ph(OG('2022/05/IMG_3099.jpeg'),'Bormes-les-Mimosas')])}
+  <p>Randonnées, balades, baignades ou dégustations : autant d'activités à vivre seul, en couple, en famille ou entre amis.</p>
+  <h3 class="s">Randonnées pédestres</h3><div class="chips"><span>Sentier du littoral</span><span>Sentier des hauteurs</span><span>Circuit des jardins</span><span>Chemin des peintres</span></div>
+  <h3 class="s">Activités nautiques</h3><ul class="bul"><li><b>Balades en mer</b> : traversées, croisières, expéditions et promenades sur la Côte d'Azur.</li><li><b>Plongée sous-marine</b> : découvertes des fonds marins méditerranéens.</li><li><b>Sports nautiques</b> : paddle, wakeboard, jet ski, parachute ascensionnel, pédal'eau ou ski nautique.</li></ul>
+  <h3 class="s">Votre séjour en un coup d'œil</h3><div class="chips"><span>Bord de mer</span><span>Massifs montagneux</span><span>Plages de sable fin</span><span>Région ensoleillée</span><span>Espaces naturels</span><span>Paysages méditerranéens</span><span>Ville du Lavandou</span></div>
+  <div class="cta"><a class="btn btn-gold" href="#activites" data-close>Voir les activités</a></div><p class="credit">Source : office de tourisme du Lavandou.</p>`},
+ nums:{t:'Numéros utiles',ic:'alert',d:'Urgences, santé et sécurité',tag:'Urgences',html:()=>NUMS.map(g=>`<h3 class="s">${g[0]}</h3><div class="numg">${g[1].map(n=>`<a class="num ${g[2]?'urg':''}" href="${tel(n[1])}"><span>${n[0]}</span><b>${n[1]}</b></a>`).join('')}</div>`).join('')+`<p class="credit">Appuyez sur un numéro pour appeler depuis votre téléphone.</p>`}};
+$('#rtiles').innerHTML=Object.entries(RES).map(([k,r])=>`<button class="rt" data-res="${k}">${IC(r.ic)}<em>${r.tag}</em><b>${r.t}</b><span>${r.d}</span></button>`).join('');
+function openRes(k){const r=RES[k];$('#pa').innerHTML=`<div class="phead"><b>${r.t}</b><button class="ico" data-close aria-label="Fermer"><svg class="ic"><use href="#i-x"/></svg></button></div><div class="pbody">${r.html()}</div>`;$('#pa').scrollTop=0;openP('#pa')}
 const T={T1:{w:[620,690,780,690,620],d:110},T2:{w:[660,770,830,770,660],d:130},T3:{w:[990,1110,1290,1110,990],d:160}};
 const B=[[4,25,5,13],[5,13,6,4],[6,4,8,22],[8,22,9,5],[9,5,10,24]];
 function per(dt){const v=(dt.getMonth()+1)*100+dt.getDate();for(let i=0;i<B.length;i++){const[a,b,c,e]=B[i];if(v>=a*100+b&&v<c*100+e)return i}return -1}
@@ -506,9 +608,12 @@ $('#eng').onsubmit=e=>{e.preventDefault();const a=new Date($('#d1').value),b=new
  q.innerHTML=!msg?`<div><div class="tot">${eur(tot)}</div><small>${n} nuit${n>1?'s':''} en ${k}, frais de dossier de 20 € inclus. Taxe de séjour en plus. Estimation sur les tarifs 2026, à confirmer pour 2027.</small></div><a class="btn btn-deep" href="#contact" id="go">Demander ce séjour</a>`:`<div><small style="color:#b4561b;font-weight:700">${msg}</small></div><a class="btn btn-line" href="#contact">Nous contacter</a>`;
  const go=$('#go');if(go)go.onclick=()=>{$('#cm').value=`Bonjour, je souhaite réserver un ${k} du ${a.toLocaleDateString('fr-FR')} au ${b.toLocaleDateString('fr-FR')} pour ${$('#px').value} personne(s). Estimation : ${eur(tot)}.`}};
 $('#cf').onsubmit=e=>{e.preventDefault();const s=encodeURIComponent('Demande de séjour - '+$('#cn').value),b=encodeURIComponent($('#cm').value+'\n\n'+$('#cn').value+'\n'+$('#cp').value+'\n'+$('#ce').value);$('#cs').textContent='Votre messagerie va s\'ouvrir. Sinon, écrivez à azurmare@groupepbi.immo.';location.href=`mailto:azurmare@groupepbi.immo?subject=${s}&body=${b}`};
-const IDX=[['accueil','Accueil','plage chemin privé parking pétanque jardin clés en main sécurité confiance expertise'],['appartements','Appartements','T1 T2 T3 façade climatisation wifi cuisine lit capacité'],['activites','Activités','Bormes-les-Mimosas Îles d\'Or Porquerolles Port-Cros Brégançon Rayol Anglade restaurants vin'],['localisation','Localisation','Saint-Clair Maures plage histoire hameaux plan carte accès'],['tarifs','Tarifs','prix semaine 4 nuits taxe de séjour arrhes dépôt de garantie animaux réserver'],['contact','Contact','téléphone e-mail formulaire adresse horaires facebook'],['residents','Espace résidents','règlement inventaire état des lieux urgence bureau mode d\'emploi bons plans']];
+const IDX=[['accueil','Accueil','plage chemin privé parking pétanque jardin clés en main sécurité confiance expertise'],['appartements','Appartements','T1 T2 T3 façade climatisation wifi cuisine lit capacité'],['activites','Activités','Bormes-les-Mimosas Îles d\'Or Porquerolles Port-Cros Brégançon Rayol Anglade restaurants vin'],['localisation','Localisation','Saint-Clair Maures plage histoire hameaux plan carte accès'],['tarifs','Tarifs','prix semaine 4 nuits taxe de séjour arrhes dépôt de garantie animaux réserver'],['contact','Contact','téléphone e-mail formulaire adresse horaires facebook'],['residents','Espace résidents','règlement inventaire état descriptif plan d\'accès numéros utiles urgence bureau mode d\'emploi lessive four idées vacances temps forts']];
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
 $('#q').oninput=()=>{const q=norm($('#q').value.trim());$('#res').innerHTML=q?(IDX.filter(i=>norm(i[1]+' '+i[2]).includes(q)).map(i=>`<a href="#${i[0]}" data-close><b>${i[1]}</b><span>${i[2].split(' ').slice(0,6).join(' ')}…</span></a>`).join('')||'<span style="color:var(--muted)">Aucun résultat.</span>'):''};
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+function rev(){$$('.card,.fact,.tile,.rcard,.rt,.hc,.cond>div,.split>div,.engine,.row').forEach(e=>{if(!e.classList.contains('rv')){e.classList.add('rv');io.observe(e)}})}
+rev();addEventListener('hashchange',()=>setTimeout(rev,50));
 show();
 </script>
 </body>
