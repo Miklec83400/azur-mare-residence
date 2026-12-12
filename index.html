@@ -46,7 +46,7 @@ header{position:fixed;inset:0 0 auto 0;z-index:50;background:var(--hdr);backdrop
 .logo{display:flex;align-items:center;color:var(--logo)!important;text-decoration:none}
 .lg{height:64px;width:auto;display:block;color:var(--logo)}
 nav.main{display:flex;gap:2px}
-nav.main a{padding:.5rem .8rem;border-radius:999px;text-decoration:none;font-weight:600;font-size:.88rem;color:var(--ink)}
+nav.main a{white-space:nowrap;padding:.5rem .8rem;border-radius:999px;text-decoration:none;font-weight:600;font-size:.88rem;color:var(--ink)}
 nav.main a:hover,nav.main a.on{background:var(--gold);color:var(--on-gold)}
 .tools{display:flex;gap:8px;align-items:center}
 .ico{width:42px;height:42px;border-radius:50%;border:0;background:var(--soft);color:var(--ink);cursor:pointer;display:grid;place-items:center}
@@ -249,7 +249,7 @@ footer a{display:block;text-decoration:none;padding:3px 0;opacity:.85}footer a:h
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-<symbol id="logo" viewBox="0 0 377 189"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M50 96V32H116"/><path d="M326 92V156H261"/><path d="M138 98a50 50 0 0 1 100 0" opacity=".45"/><path d="M146 98q42 30 84 0" opacity=".35"/><path d="M188 34v14M155 44l7 12M221 44l-7 12M130 66l12 7M246 66l-12 7M114 92h14M248 92h14"/></g><text x="188" y="110" text-anchor="middle" font-family="Montserrat,Manrope,sans-serif" font-weight="700" font-size="39" letter-spacing="3.2" fill="currentColor">AZUR MARE</text><text x="188" y="132" text-anchor="middle" font-family="Montserrat,Manrope,sans-serif" font-weight="600" font-size="12.5" letter-spacing="2" fill="currentColor">LOCATIONS VACANCES</text><g fill="currentColor"><path id="st" d="M164 138l2.4 5 5.6.7-4.1 3.8 1.1 5.5-5-2.8-5 2.8 1.1-5.5-4.1-3.8 5.6-.7z" transform="translate(24 -3) scale(.9)"/><use href="#st" x="24"/><use href="#st" x="48"/></g></symbol>
+<symbol id="logo" viewBox="0 0 377 189"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M50 96V32H116"/><path d="M326 92V156H261"/><path d="M138 98a50 50 0 0 1 100 0" opacity=".45"/><path d="M146 98q42 30 84 0" opacity=".35"/><path d="M188 34v14M155 44l7 12M221 44l-7 12M130 66l12 7M246 66l-12 7M114 92h14M248 92h14"/></g><text x="188" y="110" text-anchor="middle" font-family="Montserrat,Manrope,sans-serif" font-weight="700" font-size="39" letter-spacing="3.2" fill="currentColor">AZUR MARE</text><text x="188" y="132" text-anchor="middle" font-family="Montserrat,Manrope,sans-serif" font-weight="600" font-size="12.5" letter-spacing="2" fill="currentColor">LOCATIONS VACANCES</text><g fill="currentColor"><path id="st" d="M164 138l2.4 5 5.6.7-4.1 3.8 1.1 5.5-5-2.8-5 2.8 1.1-5.5-4.1-3.8 5.6-.7z" transform="translate(24 -3) scale(.9)"/><use href="#st" x="24"/><use href="#st" x="48"/></g></symbol>
 <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
 <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
 <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
@@ -274,7 +274,7 @@ footer a{display:block;text-decoration:none;padding:3px 0;opacity:.85}footer a:h
 </svg>
 
 <header id="hd"><div class="wrap bar">
-  <a class="logo" href="#accueil" aria-label="Azur - Mare Résidence, accueil"><svg class="lg" viewBox="40 22 296 142" role="img"><use href="#logo"/></svg></a>
+  <a class="logo" href="#accueil" aria-label="Azur - Mare Résidence, accueil"><svg class="lg" viewBox="40 22 296 142" role="img"><use href="#logo"/></svg></a>
   <nav class="main" id="nav"></nav>
   <div class="tools">
     <button class="ico" id="bt" aria-label="Mode clair ou sombre"><svg class="ic"><use href="#i-theme"/></svg></button>
@@ -428,7 +428,7 @@ footer a{display:block;text-decoration:none;padding:3px 0;opacity:.85}footer a:h
 </main>
 
 <footer><div class="wrap"><div class="fg">
-  <div><svg class="lg" viewBox="40 22 296 142" style="color:#d6c293;height:84px" role="img" aria-label="Azur - Mare"><use href="#logo"/></svg><p style="margin-top:8px">Chemin des Naiades<br>Saint-Clair, 83980 Le Lavandou</p></div>
+  <div><svg class="lg" viewBox="40 22 296 142" style="color:#d6c293;height:84px" role="img" aria-label="Azur - Mare"><use href="#logo"/></svg><p style="margin-top:8px">Chemin des Naiades<br>Saint-Clair, 83980 Le Lavandou</p></div>
   <div><h4>Explorer</h4><a href="#appartements">Appartements</a><a href="#activites">Activités</a><a href="#localisation">Localisation</a></div>
   <div><h4>Séjourner</h4><a href="#tarifs">Tarifs</a><a href="#contact">Contact</a><a href="#residents">Espace résidents</a></div>
   <div><h4>Nous joindre</h4><a href="tel:+33494461502">04 94 46 15 02</a><a href="tel:+33670327443">06 70 32 74 43</a><a href="mailto:azurmare@groupepbi.immo">azurmare@groupepbi.immo</a></div>
