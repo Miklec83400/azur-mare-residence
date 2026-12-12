@@ -42,16 +42,16 @@ h1{font-size:clamp(2.5rem,6.5vw,4.8rem)}h2{font-size:clamp(1.7rem,3.2vw,2.5rem)}
 .btn-line{border:1.5px solid currentColor;background:transparent;color:var(--ink)}
 .ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
 header{position:fixed;inset:0 0 auto 0;z-index:50;background:var(--hdr);backdrop-filter:blur(12px);box-shadow:0 2px 18px rgba(14,58,82,.1)}
-.bar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:9px;padding-bottom:9px}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:10px;padding-bottom:7px}
 .logo{display:flex;align-items:center;color:var(--logo)!important;text-decoration:none}
-.lg{height:60px;width:auto;display:block;color:var(--logo)}
+.lg{height:66px;width:auto;display:block;color:var(--logo)}
 nav.main{display:flex;gap:2px}
 nav.main a{white-space:nowrap;padding:.5rem .8rem;border-radius:999px;text-decoration:none;font-weight:600;font-size:.88rem;color:var(--ink)}
 nav.main a:hover,nav.main a.on{background:var(--gold);color:var(--on-gold)}
 .tools{display:flex;gap:8px;align-items:center}
 .ico{width:42px;height:42px;border-radius:50%;border:0;background:var(--soft);color:var(--ink);cursor:pointer;display:grid;place-items:center}
 .burger{display:none}
-@media(max-width:1020px){nav.main,.tools .btn{display:none}.burger{display:grid}.lg{height:46px}.tools{gap:8px}.tools .ico{width:46px;height:46px}.bar{padding-top:9px;padding-bottom:9px}}
+@media(max-width:1020px){nav.main,.tools .btn{display:none}.burger{display:grid}.lg{height:56px}.tools{gap:8px}.tools .ico{width:44px;height:44px}.bar{padding-top:9px;padding-bottom:6px}}
 .veil{position:fixed;inset:0;background:rgba(8,24,34,.5);z-index:60;opacity:0;pointer-events:none;transition:opacity .25s}
 .veil.open{opacity:1;pointer-events:auto}
 .panel{position:fixed;inset:0 0 0 auto;width:min(420px,92vw);background:var(--card);color:var(--ink);z-index:70;transform:translateX(105%);transition:transform .3s cubic-bezier(.2,.8,.2,1);padding:22px;display:flex;flex-direction:column;gap:16px;overflow:auto;box-shadow:-20px 0 60px rgba(0,0,0,.3)}
