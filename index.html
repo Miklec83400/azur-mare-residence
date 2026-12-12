@@ -98,7 +98,7 @@ section{padding:clamp(44px,6vw,84px) 0}
 .quote{grid-column:1/-1;border-top:1px dashed var(--line);padding-top:12px;display:none;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}.quote.on{display:flex}
 .quote .tot{font-family:var(--display);font-size:1.9rem;color:var(--azur)}.quote small{color:var(--muted);display:block;max-width:42rem}
 @media(max-width:900px){.engine{grid-template-columns:1fr 1fr}.engine .btn{grid-column:1/-1}}.engine>*{min-width:0}.engine input,.engine select{min-width:0;max-width:100%}@media(max-width:400px){.engine{grid-template-columns:1fr}}
-.split{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(24px,5vw,64px);align-items:center}
+.split>*{min-width:0}.split{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(24px,5vw,64px);align-items:center}
 .split h2{margin:8px 0 12px}.split p{color:var(--muted);max-width:34rem}
 .media{border-radius:var(--r);aspect-ratio:4/5;box-shadow:var(--shadow)}
 @media(max-width:820px){.split,.split[style]{grid-template-columns:1fr!important}.media{aspect-ratio:4/3}}
@@ -113,8 +113,8 @@ section{padding:clamp(44px,6vw,84px) 0}
 .strip .tile .photo{position:absolute;inset:0}.strip .tile div:not(.photo){position:relative;z-index:2}.strip b{display:block;font-family:var(--display);font-size:1.15rem}.strip span{font-size:.82rem;opacity:.9}
 @media(max-width:860px){.strip{grid-template-columns:1fr 1fr}}
 .band{background:var(--deep);color:var(--on-deep)}.band .eyebrow{color:#e0cf9f}.band p{color:#cfe0e8}
-.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
-.trio div{border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:14px;font-family:var(--display);font-size:1.1rem;color:#e0cf9f;text-align:center}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:20px}
+.trio div{border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:14px 6px;font-family:var(--display);font-size:clamp(.92rem,4vw,1.1rem);color:#e0cf9f;text-align:center}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;text-decoration:none;transition:transform .25s,box-shadow .25s;cursor:pointer;text-align:left;font:inherit;color:inherit;padding:0}
 .card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
